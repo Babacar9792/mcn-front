@@ -28,7 +28,9 @@ const en = {
     admission: 'Admission',
     location: 'Location',
     book_tickets: 'Book Tickets',
-    learn_more: 'Learn More'
+    learn_more: 'Learn More',
+    description: 'Discover our current exhibitions showcasing the diversity and richness of African civilizations',
+    work: 'Explore some of our most treasured pieces from across African civilizations'
   },
 
   collections: {
@@ -55,7 +57,7 @@ const en = {
     share: 'Share'
   },
 
-  exhibitions: {
+  exhibition: {
     title: 'Exhibitions',
     subtitle: 'Discover our current and upcoming exhibitions',
     permanent: 'Permanent Exhibitions',
@@ -74,7 +76,9 @@ const en = {
     opening_hours: 'Opening hours',
     location: 'Location',
     admission: 'Admission',
-    included_with_general: 'Included with general admission'
+    included_with_general: 'Included with general admission',
+    need: 'Everything you need to know for your visit',
+    locations: 'Near the Grand Theatre',
   },
 
   about: {
@@ -107,7 +111,8 @@ const en = {
     student: 'Student',
     child: 'Child (under 12)',
     senior: 'Senior (65+)',
-    free: 'Free'
+    free: 'Free',
+    need: 'Everything you need to know for your visit'
   },
 
   virtual_tour: {
@@ -133,6 +138,16 @@ const en = {
     student_price: '5000 CFA',
     child_price: 'Free',
     senior_price: '6000 CFA'
+  },
+
+  opening_hours:{
+    hours: 'Tuesday - Sunday',
+    hours_range: '9:00 AM - 6:00 PM',
+    closed_on_mondays: 'Closed on Mondays',
+    adults: 'Adults: 10 000 FCFA',
+    students: 'Students: 6 500 FCFA',
+    children: 'Children: Free',
+    seniors: 'Seniors: 7 800 FCFA'
   }
 };
 

@@ -5,6 +5,10 @@ import enCommon from './en/common';
 import frCommon from './fr/common';
 import enArtworks from './en/artworks';
 import frArtworks from './fr/artworks';
+import esCommon from './es/common';
+import esArtworks from './es/artworks';
+import woCommon from './wo/common';
+import woArtworks from './wo/artworks';
 
 export const resources = {
   fr: { 
@@ -19,6 +23,18 @@ export const resources = {
       ...enArtworks
     } 
   },
+  es: {
+    translation: {
+      ...esCommon,
+      ...esArtworks
+    }
+  },
+  wo: {
+    translation: {
+      ...woCommon,
+      ...woArtworks
+    }
+  }
 };
 
 i18n
