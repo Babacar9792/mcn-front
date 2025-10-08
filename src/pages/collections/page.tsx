@@ -259,9 +259,9 @@ export default function Collections() {
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-amber-600 to-amber-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-5xl font-bold mb-6">{t('title')}</h1>
+          <h1 className="text-5xl font-bold mb-6">{t('collections.title')}</h1>
           <p className="text-xl max-w-3xl mx-auto">
-            {t('subtitle')}
+            {t('collections.subtitle')}
           </p>
         </div>
       </section>
@@ -276,7 +276,7 @@ export default function Collections() {
                 <i className="ri-search-line absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
                 <input
                   type="text"
-                  placeholder={t('search_placeholder')}
+                  placeholder={t('collections.search_placeholder')}
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   className="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
@@ -287,7 +287,7 @@ export default function Collections() {
             {/* Filters */}
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex flex-col">
-                <label className="text-sm font-medium text-gray-700 mb-1">{t('filter_by')} Category</label>
+                {/* <label className="text-sm font-medium text-gray-700 mb-1">{t('collections.filter_by')} Category</label> */}
                 <select
                   value={selectedCategory}
                   onChange={(e) => setSelectedCategory(e.target.value)}
@@ -302,7 +302,7 @@ export default function Collections() {
               </div>
 
               <div className="flex flex-col">
-                <label className="text-sm font-medium text-gray-700 mb-1">{t('filter_by')} Civilization</label>
+                {/* <label className="text-sm font-medium text-gray-700 mb-1">{t('collections.filter_by')} Civilization</label> */}
                 <select
                   value={selectedCivilization}
                   onChange={(e) => setSelectedCivilization(e.target.value)}
@@ -325,7 +325,7 @@ export default function Collections() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-6 flex justify-between items-center">
             <p className="text-gray-600">
-              Showing {filteredArtworks.length} of {artworks.length} artworks
+              {t('collections.showing')} {filteredArtworks.length} {t('collections.of')} {artworks.length} {t('collections.artworks')}
             </p>
           </div>
 
@@ -364,14 +364,14 @@ export default function Collections() {
                       className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white px-3 py-1.5 text-sm rounded-md flex-1"
                     >
                       <i className="ri-eye-line mr-1"></i>
-                      {t('view_details')}
+                      {t('collections.view_details')}
                     </button>
                     <button 
                       onClick={() => openShareModal(artwork)}
                       className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-2 text-sm rounded-md flex-1"
                     >
                       <i className="ri-share-line mr-2"></i>
-                      Share
+                      {t('collections.share')}
                     </button>
                   </div>
                 </div>
@@ -382,8 +382,8 @@ export default function Collections() {
           {filteredArtworks.length === 0 && (
             <div className="text-center py-12">
               <i className="ri-search-line text-6xl text-gray-300 mb-4"></i>
-              <h3 className="text-xl font-semibold text-gray-600 mb-2">No artworks found</h3>
-              <p className="text-gray-500">Try adjusting your search or filter criteria</p>
+              <h3 className="text-xl font-semibold text-gray-600 mb-2">{t('collections.no_artworks_found')}</h3>
+              <p className="text-gray-500">{t('collections.try_adjusting_search')}</p>
             </div>
           )}
         </div>
@@ -403,8 +403,8 @@ export default function Collections() {
                     <i className="ri-share-line text-xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-lg font-bold text-gray-900">Share Artwork</h2>
-                    <p className="text-sm text-gray-600">Share this amazing piece</p>
+                    <h2 className="text-lg font-bold text-gray-900">{t('collections.share_artwork')}</h2>
+                    <p className="text-sm text-gray-600">{t('collections.share_this_piece')}</p>
                   </div>
                 </div>
                 <button
@@ -451,14 +451,14 @@ export default function Collections() {
                       className="w-full inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-3 rounded-lg"
                     >
                       <i className="ri-share-line mr-2"></i>
-                      Share via Device
+                      {t('collections.share_via_device')}
                     </button>
                   </div>
                 )}
 
                 {/* Social Media Options */}
                 <div className="space-y-3">
-                  <h4 className="text-sm font-medium text-gray-900 mb-3">Share on social media:</h4>
+                  <h4 className="text-sm font-medium text-gray-900 mb-3">{t('collections.share_on_social_media')}:</h4>
                   
                   <div className="grid grid-cols-2 gap-3">
                     <button
@@ -499,13 +499,13 @@ export default function Collections() {
                     className="w-full inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-gray-600 text-white hover:bg-gray-700 px-4 py-3 rounded-lg"
                   >
                     <i className="ri-mail-fill mr-2"></i>
-                    Share via Email
+                    {t('collections.share_via_email')}
                   </button>
                 </div>
 
                 {/* Copy Link */}
                 <div className="mt-4 pt-4 border-t border-gray-200">
-                  <h4 className="text-sm font-medium text-gray-900 mb-3">Or copy link:</h4>
+                  <h4 className="text-sm font-medium text-gray-900 mb-3">{t('collections.or_copy_link')}:</h4>
                   <div className="flex gap-2">
                     <input
                       type="text"
@@ -541,8 +541,8 @@ export default function Collections() {
                     <i className="ri-qr-code-line text-xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-lg font-bold text-gray-900">QR Code</h2>
-                    <p className="text-sm text-gray-600">Scan for mobile experience</p>
+                    <h2 className="text-lg font-bold text-gray-900">{t('collections.qr_code')}</h2>
+                    <p className="text-sm text-gray-600">{t('collections.scan_mobile')}</p>
                   </div>
                 </div>
                 <button
@@ -583,12 +583,12 @@ export default function Collections() {
                       <i className="ri-smartphone-line text-amber-600 text-sm"></i>
                     </div>
                     <div className="text-left">
-                      <h4 className="font-medium text-gray-900 text-sm mb-1">How to use:</h4>
+                      <h4 className="font-medium text-gray-900 text-sm mb-1">{t('collections.how_to_use')}:</h4>
                       <ul className="text-xs text-gray-700 space-y-1">
-                        <li>• Open your phone's camera app</li>
-                        <li>• Point camera at the QR code</li>
-                        <li>• Tap the notification to open</li>
-                        <li>• Access audio guide and details</li>
+                        <li>• {t('collections.open_camera')}</li>
+                        <li>• {t('collections.point_camera')}</li>
+                        <li>• {t('collections.tap_notification')}</li>
+                        <li>• {t('collections.access_guide')}</li>
                       </ul>
                     </div>
                   </div>
@@ -605,7 +605,7 @@ export default function Collections() {
                     className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-4 py-2 text-sm rounded-md flex-1"
                   >
                     <i className="ri-link mr-2"></i>
-                    Copy Link
+                    {t('collections.copy_link')}
                   </button>
                   <button 
                     onClick={() => {
@@ -623,7 +623,7 @@ export default function Collections() {
                     className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-2 text-sm rounded-md flex-1"
                   >
                     <i className="ri-share-line mr-2"></i>
-                    Share
+                    {t('collections.share')}
                   </button>
                 </div>
               </div>
@@ -668,13 +668,13 @@ export default function Collections() {
                       <div className="w-24 h-24 mx-auto bg-white rounded-lg flex items-center justify-center mb-3 border-2 border-gray-200">
                         <i className="ri-qr-code-line text-3xl text-gray-600"></i>
                       </div>
-                      <p className="text-sm text-gray-600 mb-2">Scan QR Code for mobile experience</p>
+                      <p className="text-sm text-gray-600 mb-2">{t('collections.scan_qr_mobile')}</p>
                       <button
                         onClick={() => generateQRCode(selectedArtwork)}
                         className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-2 text-sm rounded-md"
                       >
                         <i className="ri-qr-code-line mr-2"></i>
-                        Generate QR Code
+                        {t('collections.generate_qr')}
                       </button>
                     </div>
                   </div>
@@ -695,13 +695,13 @@ export default function Collections() {
 
                     {/* Description */}
                     <div>
-                      <h4 className="text-lg font-semibold text-gray-900 mb-3">Description</h4>
+                      <h4 className="text-lg font-semibold text-gray-900 mb-3">{t('collections.description_label')}</h4>
                       <p className="text-gray-700 leading-relaxed">{selectedArtwork.description}</p>
                     </div>
 
                     {/* Multimedia Controls */}
                     <div className="space-y-4">
-                      <h4 className="text-lg font-semibold text-gray-900">Multimedia Experience</h4>
+                      <h4 className="text-lg font-semibold text-gray-900">{t('collections.multimedia_experience')}</h4>
                       
                       {/* Audio Guide */}
                       <div className="bg-gray-50 rounded-lg p-4">
@@ -711,8 +711,8 @@ export default function Collections() {
                               <i className="ri-headphone-line text-amber-600"></i>
                             </div>
                             <div>
-                              <p className="font-medium text-gray-900">Audio Guide</p>
-                              <p className="text-sm text-gray-600">Listen to detailed commentary</p>
+                              <p className="font-medium text-gray-900">{t('collections.audio_guide.title')}</p>
+                              <p className="text-sm text-gray-600">{t('collections.audio_guide.description')}</p>
                             </div>
                           </div>
                           <button 
@@ -720,7 +720,7 @@ export default function Collections() {
                             className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-2 text-sm rounded-md"
                           >
                             <i className="ri-play-line mr-2"></i>
-                            Play
+                            {t('collections.audio_guide.play')}
                           </button>
                         </div>
                       </div>
@@ -733,8 +733,8 @@ export default function Collections() {
                               <i className="ri-video-line text-amber-600"></i>
                             </div>
                             <div>
-                              <p className="font-medium text-gray-900">Video Guide</p>
-                              <p className="text-sm text-gray-600">Watch expert analysis</p>
+                              <p className="font-medium text-gray-900">{t('collections.video_guide.title')}</p>
+                              <p className="text-sm text-gray-600">{t('collections.video_guide.description')}</p>
                             </div>
                           </div>
                           <button 
@@ -742,7 +742,7 @@ export default function Collections() {
                             className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-4 py-2 text-sm rounded-md"
                           >
                             <i className="ri-play-line mr-2"></i>
-                            Watch
+                            {t('collections.video_guide.action')}
                           </button>
                         </div>
                       </div>
@@ -751,18 +751,18 @@ export default function Collections() {
                       <div className="flex gap-3 pt-4">
                         <button className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-6 py-3 rounded-md flex-1">
                           <i className="ri-bookmark-line mr-2"></i>
-                          Save to Favorites
+                            {t('collections.favorites_actions.save')}
                         </button>
                         <button 
                           onClick={() => copyArtworkLink(selectedArtwork)}
                           className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-4 py-2 text-sm rounded-md flex-1"
                         >
                           <i className="ri-link mr-2"></i>
-                          Copy Link
+                          {t('collections.favorites_actions.copy')}
                         </button>
                         <button className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md">
                           <i className="ri-share-line mr-2"></i>
-                          Share
+                          {t('collections.favorites_actions.share')}
                         </button>
                       </div>
                     </div>
@@ -788,7 +788,7 @@ export default function Collections() {
                     <i className="ri-headphone-line text-2xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900">Audio Guide</h2>
+                    <h2 className="text-xl font-bold text-gray-900">{t('collections.audio_guide.title')}</h2>
                     <p className="text-gray-600">{currentAudioArtwork.title}</p>
                   </div>
                 </div>
@@ -847,11 +847,10 @@ export default function Collections() {
 
                 {/* Audio Description */}
                 <div className="mt-6 p-4 bg-gray-50 rounded-lg">
-                  <h4 className="font-medium text-gray-900 mb-2">Audio Guide Content</h4>
+                  <h4 className="font-medium text-gray-900 mb-2">{t('collections.audio_guide.audio_guide_content')}</h4>
                   <p className="text-sm text-gray-700 leading-relaxed">
-                    Welcome to the audio guide for {currentAudioArtwork.title}. {currentAudioArtwork.description} 
-                    This detailed commentary will take you through the historical significance, artistic techniques, 
-                    and cultural context of this remarkable artifact from {currentAudioArtwork.civilization}.
+                    {t('collections.audio_guide.audio_guide_welcome')} {currentAudioArtwork.title}. {currentAudioArtwork.description} 
+                    {t('collections.audio_guide.audio_guide_welcome_description')} {currentAudioArtwork.civilization}.
                   </p>
                 </div>
               </div>
@@ -874,7 +873,7 @@ export default function Collections() {
                     <i className="ri-video-line text-2xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900">Video Guide</h2>
+                    <h2 className="text-xl font-bold text-gray-900">{t('collections.video_guide.title')}</h2>
                     <p className="text-gray-600">{currentVideoArtwork.title}</p>
                   </div>
                 </div>
@@ -929,23 +928,23 @@ export default function Collections() {
                   </div>
                   
                   <div className="bg-gray-50 rounded-lg p-4">
-                    <h4 className="font-medium text-gray-900 mb-3">Video Guide Features</h4>
+                    <h4 className="font-medium text-gray-900 mb-3">{t('collections.video_guide_features_title')}</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       <li className="flex items-center">
                         <i className="ri-check-line text-amber-600 mr-2"></i>
-                        Expert commentary and analysis
+                        {t('collections.video_guide_feature_1')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-amber-600 mr-2"></i>
-                        Historical context and significance
+                        {t('collections.video_guide_feature_2')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-amber-600 mr-2"></i>
-                        Artistic techniques and materials
+                        {t('collections.video_guide_feature_3')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-amber-600 mr-2"></i>
-                        Cultural and social background
+                        {t('collections.video_guide_feature_4')}
                       </li>
                     </ul>
                   </div>
