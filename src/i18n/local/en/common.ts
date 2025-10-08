@@ -324,7 +324,7 @@ const en = {
     team: {
       title: 'Our Leadership Team',
       subtitle: 'Meet the dedicated professionals who guide our mission',
-      director_name: 'Dr. Aminata Diallo',
+      director_name: 'Hamady Bocoum',
       director_title: 'Museum Director',
       director_desc: 'Leading cultural preservation initiatives across Africa with over 20 years of experience',
       curator_name: 'Prof. Kwame Asante',

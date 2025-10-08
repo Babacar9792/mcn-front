@@ -322,8 +322,8 @@ const fr = {
     team: {
       title: 'Notre Équipe Dirigeante',
       subtitle: 'Rencontrez les professionnels dévoués qui guident notre mission',
-      director_name: 'Dr. Aminata Diallo',
-      director_title: 'Directrice du Musée',
+      director_name: 'Hamady Bocoum',
+      director_title: 'Directeur du Musée',
       director_desc: 'Dirige les initiatives de préservation culturelle à travers l\'Afrique avec plus de 20 ans d\'expérience',
       curator_name: 'Prof. Kwame Asante',
       curator_title: 'Conservateur en Chef',

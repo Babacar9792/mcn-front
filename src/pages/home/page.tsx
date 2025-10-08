@@ -20,7 +20,7 @@ export default function Home() {
       <section 
         className="relative h-screen flex items-center justify-center text-white"
         style={{
-          backgroundImage: 'url(https://readdy.ai/api/search-image?query=Majestic%20African%20museum%20interior%20with%20ancient%20artifacts%2C%20golden%20lighting%2C%20cultural%20heritage%20displays%2C%20visitors%20exploring%2C%20grand%20architecture%2C%20warm%20ambient%20lighting%2C%20educational%20environment%2C%20prestigious%20cultural%20institution&width=1920&height=1080&seq=hero001&orientation=landscape)',
+          backgroundImage: 'url(src/assets/mcn_nuit.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
