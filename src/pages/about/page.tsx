@@ -146,7 +146,7 @@ export default function About() {
             </div>
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
-                src="src\assets\mcn_nuit.png"
+                src="assets/mcn_nuit.png"
                 alt={t('about.mission_title')}
                 className="w-full h-full object-cover object-top"
               />
@@ -161,7 +161,7 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
-                src="src\assets\histoire.jpg"
+                src="assets/histoire.jpg"
                 alt={t('about.history_title')}
                 className="w-full h-full object-cover object-top"
               />

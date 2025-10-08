@@ -20,7 +20,7 @@ export default function Home() {
       <section 
         className="relative h-screen flex items-center justify-center text-white"
         style={{
-          backgroundImage: 'url(src/assets/mcn_nuit.png)',
+          backgroundImage: 'url(assets/mcn_nuit.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center'
         }}
