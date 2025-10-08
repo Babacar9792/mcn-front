@@ -210,16 +210,16 @@ const wo = {
     }
   },
 
-  about: {
-    title: 'Ci mbirum Musée bi',
-    subtitle: 'Xam seen liggéey, seen jaar ak seen doole',
-    mission_title: 'Seen liggéey',
-    mission_text: 'Aar ak leeral cosaan ak doole yu Afrig, te jàppale ci xam ak nangu seen njàng mi ci àdduna.',
-    history_title: 'Seen jaar',
-    history_text: 'Musée des Civilisations Noires dafa tàmbalee ci 2018 ngir wone leeru ak niroo cosaan yu Afrig.',
-    values_title: 'Seen doole yi',
-    values_text: 'Nun di liggéey ngir njàng, aar, ak seddoo ci cosaan.'
-  },
+  // about: {
+  //   title: 'Ci mbirum Musée bi',
+  //   subtitle: 'Xam seen liggéey, seen jaar ak seen doole',
+  //   mission_title: 'Seen liggéey',
+  //   mission_text: 'Aar ak leeral cosaan ak doole yu Afrig, te jàppale ci xam ak nangu seen njàng mi ci àdduna.',
+  //   history_title: 'Seen jaar',
+  //   history_text: 'Musée des Civilisations Noires dafa tàmbalee ci 2018 ngir wone leeru ak niroo cosaan yu Afrig.',
+  //   values_title: 'Seen doole yi',
+  //   values_text: 'Nun di liggéey ngir njàng, aar, ak seddoo ci cosaan.'
+  // },
 
   contact: {
     title: 'Jokkondiral ak Wone',
@@ -277,6 +277,162 @@ const wo = {
     students: 'Jàngatkat yi : 6 500 FCFA',
     children: 'Xale yi : Bokkul xamle',
     seniors: 'Nit ñi bokk ci jamono ju mag ju weesu : 7 800 FCFA'
+  },
+
+  about: {
+    title: 'Ci mbirum Musée bi',
+    subtitle: 'Xam seen liggéey, seen jaar ak seen doole',
+    mission_title: 'Seen liggéey',
+    mission_text: 'Aar ak leeral cosaan ak doole yu Afrig, te jàppale ci xam ak nangu seen njàng mi ci àdduna.',
+    history_title: 'Seen jaar',
+    history_text: 'Musée des Civilisations Noires dafa tàmbalee ci 2018 ngir wone leeru ak niroo cosaan yu Afrig.',
+    values_title: 'Seen doole yi',
+    values_text: 'Nun di liggéey ngir njàng, aar, ak seddoo ci cosaan.',
+    
+    // Statistiques
+    stats: {
+      artifacts: 'Làkk yi',
+      galleries: 'Galeri yi',
+      annual_visitors: 'Nit ñi ñëw ci at bi',
+      countries: 'Réew yi ñu wone'
+    },
+    
+    // Chronologie
+    timeline: {
+      opening_title: '2018 - Ubbiku bu mag',
+      opening_desc: 'Inauguration bu ofisiyel ak nit yu jëm ci àdduna ak leeral cosaan',
+      unesco_title: '2019 - Xam-xam UNESCO',
+      unesco_desc: 'Nangu ko ci Centre bu Catégorie 2 ci UNESCO',
+      digital_title: '2020 - Innovation Numérique',
+      digital_desc: 'Tambali wone bu virtual ak jël koleksiyoŋ bi ci digital'
+    },
+    
+    // Cartes Valeurs
+    values_cards: {
+      education_title: 'Njàng',
+      education_desc: 'Jàppale ci jàng ak xam-xam ci ay programme yu bees',
+      preservation_title: 'Aar',
+      preservation_desc: 'Ngir aar cosaan bu Afrig ci yëngu yi di ñëw',
+      accessibility_title: 'Mën a jël',
+      accessibility_desc: 'Jël koleksiyoŋ yi yépp ci nit yépp, balaa lu ñu am',
+      exchange_title: 'Seddoo ci cosaan',
+      exchange_desc: 'Defar pont ci biir cosaan yi te jàppale xam-xam bu àdduna'
+    },
+    
+    // Section Équipe
+    team: {
+      title: 'Seen ekip bu mag',
+      subtitle: 'Xam nit ñi di liggéey ci seen liggéey',
+      director_name: 'Dr. Aminata Diallo',
+      director_title: 'Boroom Musée bi',
+      director_desc: 'Di toog ci aar cosaan ci Afrig ak 20 at yu jëm ci xam-xam',
+      curator_name: 'Prof. Kwame Asante',
+      curator_title: 'Conservateur bu mag',
+      curator_desc: 'Expert bu ñu xam ci jaar bu làkk yu Afrig ak anthropologie culturelle',
+      education_name: 'Dr. Mamadou Sow',
+      education_title: 'Boroom njàng',
+      education_desc: 'Di defar programme yu njàng yu bees ci nit yu bari'
+    },
+    
+    // Appel à l'Action
+    cta: {
+      title: 'Bokk ci seen liggéey',
+      subtitle: 'Jàppale ci aar ak leeral cosaan bu Afrig',
+      become_member: 'Am Adhésion',
+      make_donation: 'Jox'
+    },
+    
+    // Modal Adhésion
+    membership: {
+      modal_title: 'Adhésion ci Musée bi',
+      modal_subtitle: 'Bokk ci ñu ñépp ci jàppale cosaan',
+      choose_level: 'Tànnal sa niveau bu adhésion',
+      
+      // Niveaux
+      individual_name: 'Adhésion bu benn kër',
+      individual_price: '25 000 FCFA/at',
+      family_name: 'Adhésion bu kër',
+      family_price: '45 000 FCFA/at',
+      patron_name: 'Adhésion bu mécène',
+      patron_price: '125 000 FCFA/an',
+      
+      // Avantages
+      benefits: {
+        free_admission: 'Dugg bu jàmm ci musée bi',
+        family_admission: 'Dugg bu jàmm ci 4 nit ci kër',
+        priority_booking: 'Réservation bu priorité ci njooween yi',
+        newsletter: 'Newsletter bu weer ak contenu exclusif',
+        discount_10: '10% réduction ci boutique bi',
+        discount_15: '15% réduction ci boutique bi',
+        discount_20: '20% réduction ci boutique bi',
+        members_events: 'Jël événement yi ñu nekk ci membre',
+        children_workshop: 'Atelier bu jàmm ci xale yi',
+        vip_access: 'Accès VIP ci vernissage yi',
+        curator_tours: 'Visite privée ci trimester ak conservateur',
+        patron_events: 'Jël événement yi ñu nekk ci mécène',
+        behind_scenes: 'Visite bu at ci biir',
+        recognition: 'Xam ci rapport annuel'
+      },
+      
+      more_benefits: '+{count} yeneen avantage',
+      
+      // Champs de Formulaire
+      first_name: 'Turu jëkk',
+      last_name: 'Turu njëkk',
+      email_address: 'Màkkaanu Email',
+      phone_number: 'Numméro Telefon',
+      address: 'Adrees',
+      city: 'Dëkk',
+      state: 'Région',
+      country: 'Réew',
+      
+      // Placeholders
+      placeholder_first_name: 'Bindal sa turu jëkk',
+      placeholder_last_name: 'Bindal sa turu njëkk',
+      placeholder_email: 'sa.email@exemple.com',
+      placeholder_phone: '+221 77 123 45 67',
+      placeholder_address: 'Adrees postal',
+      placeholder_city: 'Dëkk',
+      placeholder_state: 'Région',
+      placeholder_country: 'Réew',
+      placeholder_comments: 'Demandes spéciales walla commentaires (max 500 araf)',
+      
+      // Centres d'Intérêt
+      interests_title: 'Li ngay bëgg (Tànnal lépp li nga bëgg)',
+      interest_egypt: 'Làkk bu Misra gu jëm kanam',
+      interest_west_africa: 'Empires bu Afrig bu sowwu',
+      interest_contemporary: 'Làkk bu Afrig bu leegi',
+      interest_textiles: 'Wéef bu njëkka kanam',
+      interest_music: 'Njëlu musique',
+      interest_archaeology: 'Làkk bu archéologie',
+      interest_education: 'Programme yu njàng',
+      interest_events: 'Événement yu cosaan',
+      
+      // Champs Supplémentaires
+      special_requests: 'Demandes Spéciales walla Commentaires',
+      max_characters: 'Maximum 500 araf',
+      newsletter_label: 'Bokk ci newsletter',
+      newsletter_desc: 'Am xibaar ci njooween, événement ak musée bi',
+      terms_label: 'Nangu naa règlement yi',
+      terms_desc: 'Bu nga tànnal kii, dangay nangu règlement yi, politique de confidentialité ak préférences yi',
+      
+      // Boutons
+      cancel: 'Neenal',
+      submitting: 'Yonnee na...',
+      submit_application: 'Yonnee demande bu adhésion',
+      
+      // Message de Succès
+      success_title: 'Demande bu Adhésion bi yonnee na !',
+      success_message: 'Jërëjëf ci sa intérêt ngir am adhésion. Dinañu xool sa demande te jokkoo la ci 2-3 fan yu liggéey ak détails yi ak instructions bu paiement.',
+      success_next_title: 'Lan mooy ñëw ?',
+      success_step_1: 'Dinaa la am email bu confirmation',
+      success_step_2: 'Seen ekip dinañu traiter sa demande',
+      success_step_3: 'Dinañu la yónnee matériel bu adhésion ak informations yi',
+      success_step_4: 'Sa carte bu membre bi dina la yónnee ci 5-7 fan yu liggéey',
+      
+      // Indicateur requis
+      required: '*'
+    }
   }
 };
 

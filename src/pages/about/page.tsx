@@ -128,26 +128,26 @@ export default function About() {
               <div className="grid grid-cols-2 gap-6">
                 <div className="text-center">
                   <div className="text-3xl font-bold text-amber-600 mb-2">50,000+</div>
-                  <div className="text-gray-600">Artifacts</div>
+                  <div className="text-gray-600">{t('about.stats.artifacts')}</div>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold text-amber-600 mb-2">15</div>
-                  <div className="text-gray-600">Galleries</div>
+                  <div className="text-gray-600">{t('about.stats.galleries')}</div>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold text-amber-600 mb-2">500,000+</div>
-                  <div className="text-gray-600">Annual Visitors</div>
+                  <div className="text-gray-600">{t('about.stats.annual_visitors')}</div>
                 </div>
                 <div className="text-center">
                   <div className="text-3xl font-bold text-amber-600 mb-2">25</div>
-                  <div className="text-gray-600">Countries Represented</div>
+                  <div className="text-gray-600">{t('about.stats.countries')}</div>
                 </div>
               </div>
             </div>
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
                 src="https://readdy.ai/api/search-image?query=Museum%20of%20Black%20Civilizations%20exterior%20building%2C%20modern%20African%20architecture%2C%20cultural%20institution%2C%20Dakar%20Senegal%2C%20grand%20entrance%2C%20visitors%20approaching%2C%20cultural%20heritage%20building%2C%20prestigious%20museum&width=600&height=400&seq=about001&orientation=landscape"
-                alt="Museum Building"
+                alt={t('about.mission_title')}
                 className="w-full h-full object-cover object-top"
               />
             </div>
@@ -162,12 +162,12 @@ export default function About() {
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
                 src="https://readdy.ai/api/search-image?query=Museum%20construction%20and%20development%2C%20African%20cultural%20institution%20building%20process%2C%20architectural%20progress%2C%20cultural%20heritage%20preservation%2C%20museum%20establishment%2C%20historical%20documentation&width=600&height=400&seq=about002&orientation=landscape"
-                alt="Museum History"
+                alt={t('about.history_title')}
                 className="w-full h-full object-cover object-top"
               />
             </div>
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">{t('about.history_title')}</h2>
+              <h2 id="history-title" className="text-4xl font-bold text-gray-900 mb-6">{t('about.history_title')}</h2>
               <p className="text-lg text-gray-600 leading-relaxed mb-8">
                 {t('about.history_text')}
               </p>
@@ -177,8 +177,8 @@ export default function About() {
                     <i className="ri-calendar-line text-amber-600"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900">2018 - Grand Opening</h3>
-                    <p className="text-gray-600">Official inauguration with international dignitaries and cultural leaders</p>
+                    <h3 className="font-semibold text-gray-900">{t('about.timeline.opening_title')}</h3>
+                    <p className="text-gray-600">{t('about.timeline.opening_desc')}</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -186,8 +186,8 @@ export default function About() {
                     <i className="ri-award-line text-amber-600"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900">2019 - UNESCO Recognition</h3>
-                    <p className="text-gray-600">Recognized as a Category 2 Centre under UNESCO auspices</p>
+                    <h3 className="font-semibold text-gray-900">{t('about.timeline.unesco_title')}</h3>
+                    <p className="text-gray-600">{t('about.timeline.unesco_desc')}</p>
                   </div>
                 </div>
                 <div className="flex items-start space-x-4">
@@ -195,8 +195,8 @@ export default function About() {
                     <i className="ri-global-line text-amber-600"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-gray-900">2020 - Digital Innovation</h3>
-                    <p className="text-gray-600">Launch of virtual tours and digital collection access</p>
+                    <h3 className="font-semibold text-gray-900">{t('about.timeline.digital_title')}</h3>
+                    <p className="text-gray-600">{t('about.timeline.digital_desc')}</p>
                   </div>
                 </div>
               </div>
@@ -220,32 +220,32 @@ export default function About() {
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-book-open-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Education</h3>
-              <p className="text-gray-600">Fostering learning and understanding through innovative educational programs</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{t('about.values_cards.education_title')}</h3>
+              <p className="text-gray-600">{t('about.values_cards.education_desc')}</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-shield-check-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Preservation</h3>
-              <p className="text-gray-600">Protecting and conserving African cultural heritage for future generations</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{t('about.values_cards.preservation_title')}</h3>
+              <p className="text-gray-600">{t('about.values_cards.preservation_desc')}</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-wheelchair-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Accessibility</h3>
-              <p className="text-gray-600">Ensuring our collections are accessible to all visitors regardless of ability</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{t('about.values_cards.accessibility_title')}</h3>
+              <p className="text-gray-600">{t('about.values_cards.accessibility_desc')}</p>
             </div>
-            
+
             <div className="text-center">
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-earth-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Cultural Exchange</h3>
-              <p className="text-gray-600">Building bridges between cultures and promoting global understanding</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">{t('about.values_cards.exchange_title')}</h3>
+              <p className="text-gray-600">{t('about.values_cards.exchange_desc')}</p>
             </div>
           </div>
         </div>
@@ -255,10 +255,8 @@ export default function About() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Leadership Team</h2>
-            <p className="text-xl text-gray-600">
-              Meet the dedicated professionals who guide our mission
-            </p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">{t('about.team.title')}</h2>
+            <p className="text-xl text-gray-600">{t('about.team.subtitle')}</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -266,39 +264,39 @@ export default function About() {
               <div className="w-24 h-24 mx-auto mb-4 overflow-hidden rounded-full">
                 <img 
                   src="https://readdy.ai/api/search-image?query=Professional%20African%20museum%20director%20portrait%2C%20cultural%20leader%2C%20academic%20professional%2C%20museum%20leadership%2C%20cultural%20heritage%20expert%2C%20formal%20business%20portrait&width=200&height=200&seq=team001&orientation=squarish"
-                  alt="Director"
+                  alt={t('about.team.director_name')}
                   className="w-full h-full object-cover object-top"
                 />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Dr. Aminata Diallo</h3>
-              <p className="text-amber-600 font-medium mb-3">Museum Director</p>
-              <p className="text-gray-600 text-sm">Leading cultural preservation initiatives across Africa with over 20 years of experience</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">{t('about.team.director_name')}</h3>
+              <p className="text-amber-600 font-medium mb-3">{t('about.team.director_title')}</p>
+              <p className="text-gray-600 text-sm">{t('about.team.director_desc')}</p>
             </div>
-            
+
             <div className="bg-white rounded-xl p-6 text-center shadow-lg">
               <div className="w-24 h-24 mx-auto mb-4 overflow-hidden rounded-full">
                 <img 
                   src="https://readdy.ai/api/search-image?query=Professional%20African%20museum%20curator%20portrait%2C%20art%20historian%2C%20cultural%20expert%2C%20academic%20professional%2C%20museum%20specialist%2C%20formal%20business%20portrait&width=200&height=200&seq=team002&orientation=squarish"
-                  alt="Chief Curator"
+                  alt={t('about.team.curator_name')}
                   className="w-full h-full object-cover object-top"
                 />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Prof. Kwame Asante</h3>
-              <p className="text-amber-600 font-medium mb-3">Chief Curator</p>
-              <p className="text-gray-600 text-sm">Renowned expert in African art history and cultural anthropology</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">{t('about.team.curator_name')}</h3>
+              <p className="text-amber-600 font-medium mb-3">{t('about.team.curator_title')}</p>
+              <p className="text-gray-600 text-sm">{t('about.team.curator_desc')}</p>
             </div>
-            
+
             <div className="bg-white rounded-xl p-6 text-center shadow-lg">
               <div className="w-24 h-24 mx-auto mb-4 overflow-hidden rounded-full">
                 <img 
                   src="https://readdy.ai/api/search-image?query=Professional%20African%20museum%20education%20director%20portrait%2C%20cultural%20educator%2C%20academic%20professional%2C%20museum%20specialist%2C%20formal%20business%20portrait&width=200&height=200&seq=team003&orientation=squarish"
-                  alt="Education Director"
+                  alt={t('about.team.education_name')}
                   className="w-full h-full object-cover object-top"
                 />
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">Dr. Fatou Sow</h3>
-              <p className="text-amber-600 font-medium mb-3">Education Director</p>
-              <p className="text-gray-600 text-sm">Developing innovative educational programs for diverse audiences</p>
+              <h3 className="text-xl font-bold text-gray-900 mb-2">{t('about.team.education_name')}</h3>
+              <p className="text-amber-600 font-medium mb-3">{t('about.team.education_title')}</p>
+              <p className="text-gray-600 text-sm">{t('about.team.education_desc')}</p>
             </div>
           </div>
         </div>
@@ -308,10 +306,10 @@ export default function About() {
       <section className="py-20 bg-amber-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Join Our Mission
+            {t('about.cta.title')}
           </h2>
           <p className="text-xl text-gray-600 mb-8">
-            Support the preservation and celebration of African cultural heritage
+            {t('about.cta.subtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
@@ -319,11 +317,11 @@ export default function About() {
               className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 text-lg rounded-lg "
             >
               <i className="ri-heart-line mr-2"></i>
-              Become a Member
+              {t('about.cta.become_member')}
             </button>
             <Button variant="outline" size="lg">
               <i className="ri-hand-coin-line mr-2"></i>
-              Make a Donation
+              {t('about.cta.make_donation')}
             </Button>
           </div>
         </div>
@@ -334,7 +332,7 @@ export default function About() {
         <div className="fixed inset-0 z-50 overflow-y-auto">
           <div className="flex items-center justify-center min-h-screen px-4 pt-4 pb-20 text-center sm:block sm:p-0">
             <div className="fixed inset-0 transition-opacity bg-black bg-opacity-75" onClick={closeMembershipModal}></div>
-            
+
             <div className="inline-block w-full max-w-5xl my-8 overflow-hidden text-left align-middle transition-all transform bg-white shadow-xl rounded-2xl">
               {/* Modal Header */}
               <div className="flex items-center justify-between p-6 border-b border-gray-200">
@@ -343,8 +341,8 @@ export default function About() {
                     <i className="ri-heart-line text-2xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-2xl font-bold text-gray-900">Museum Membership</h2>
-                    <p className="text-gray-600">Join our community of cultural heritage supporters</p>
+                    <h2 className="text-2xl font-bold text-gray-900">{t('about.membership.modal_title')}</h2>
+                    <p className="text-gray-600">{t('about.membership.modal_subtitle')}</p>
                   </div>
                 </div>
                 <button
@@ -361,17 +359,15 @@ export default function About() {
                   <div className="w-16 h-16 flex items-center justify-center bg-green-100 rounded-full mx-auto mb-4">
                     <i className="ri-check-line text-2xl text-green-600"></i>
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Membership Application Submitted!</h3>
-                  <p className="text-gray-600 mb-6">
-                    Thank you for your interest in becoming a museum member. We'll review your application and contact you within 2-3 business days with membership details and payment instructions.
-                  </p>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('about.membership.success_title')}</h3>
+                  <p className="text-gray-600 mb-6">{t('about.membership.success_message')}</p>
                   <div className="bg-amber-50 rounded-lg p-4">
-                    <h4 className="font-medium text-amber-800 mb-2">What happens next?</h4>
+                    <h4 className="font-medium text-amber-800 mb-2">{t('about.membership.success_next_title')}</h4>
                     <ul className="text-sm text-amber-700 space-y-1 text-left">
-                      <li>• You'll receive a confirmation email shortly</li>
-                      <li>• Our membership team will process your application</li>
-                      <li>• We'll send you membership materials and benefits information</li>
-                      <li>• Your membership card will be mailed within 5-7 business days</li>
+                      <li>• {t('about.membership.success_step_1')}</li>
+                      <li>• {t('about.membership.success_step_2')}</li>
+                      <li>• {t('about.membership.success_step_3')}</li>
+                      <li>• {t('about.membership.success_step_4')}</li>
                     </ul>
                   </div>
                 </div>
@@ -381,7 +377,7 @@ export default function About() {
                   <div className="p-6">
                     {/* Membership Tiers */}
                     <div className="mb-8">
-                      <h3 className="text-lg font-semibold text-gray-900 mb-4">Choose Your Membership Level</h3>
+                      <h3 className="text-lg font-semibold text-gray-900 mb-4">{t('about.membership.choose_level')}</h3>
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                         {membershipTiers.map((tier) => (
                           <div
@@ -412,11 +408,11 @@ export default function About() {
                               {tier.benefits.slice(0, 3).map((benefit, index) => (
                                 <li key={index} className="flex items-start">
                                   <i className="ri-check-line text-amber-600 mr-1 mt-0.5 flex-shrink-0"></i>
-                                  <span>{benefit}</span>
+                                  <span>{t(`about.membership.benefits.${benefit}`)}</span>
                                 </li>
                               ))}
                               {tier.benefits.length > 3 && (
-                                <li className="text-amber-600 text-xs">+{tier.benefits.length - 3} more benefits</li>
+                                <li className="text-amber-600 text-xs">{t('about.membership.more_benefits', { count: tier.benefits.length - 3 })}</li>
                               )}
                             </ul>
                           </div>
@@ -426,134 +422,89 @@ export default function About() {
 
                     {/* Personal Information */}
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          First Name *
-                        </label>
-                        <input
-                          type="text"
-                          name="first_name"
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="Enter your first name"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          Last Name *
-                        </label>
-                        <input
-                          type="text"
-                          name="last_name"
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="Enter your last name"
-                        />
-                      </div>
+                      {['first_name', 'last_name'].map((field) => (
+                        <div key={field}>
+                          <label className="block text-sm font-medium text-gray-700 mb-2">
+                            {t(`about.membership.${field}`)} {t('about.membership.required')}
+                          </label>
+                          <input
+                            type="text"
+                            name={field}
+                            required
+                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
+                            placeholder={t(`about.membership.placeholder_${field}`)}
+                          />
+                        </div>
+                      ))}
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          Email Address *
-                        </label>
-                        <input
-                          type="email"
-                          name="email"
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="your.email@example.com"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          Phone Number
-                        </label>
-                        <input
-                          type="tel"
-                          name="phone"
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="+1 (555) 123-4567"
-                        />
-                      </div>
+                      {['email_address', 'phone_number'].map((field) => (
+                        <div key={field}>
+                          <label className="block text-sm font-medium text-gray-700 mb-2">
+                            {t(`about.membership.${field}`)} {field === 'email_address' && t('about.membership.required')}
+                          </label>
+                          <input
+                            type={field === 'email_address' ? 'email' : 'tel'}
+                            name={field}
+                            required={field === 'email_address'}
+                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
+                            placeholder={t(`about.membership.placeholder_${field}`)}
+                          />
+                        </div>
+                      ))}
                     </div>
 
                     {/* Address Information */}
                     <div className="mb-6">
                       <label className="block text-sm font-medium text-gray-700 mb-2">
-                        Address *
+                        {t('about.membership.address')} {t('about.membership.required')}
                       </label>
                       <input
                         type="text"
                         name="address"
                         required
                         className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                        placeholder="Street address"
+                        placeholder={t('about.membership.placeholder_address')}
                       />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          City *
-                        </label>
-                        <input
-                          type="text"
-                          name="city"
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="City"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          State/Province
-                        </label>
-                        <input
-                          type="text"
-                          name="state"
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="State/Province"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">
-                          Country *
-                        </label>
-                        <input
-                          type="text"
-                          name="country"
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                          placeholder="Country"
-                        />
-                      </div>
+                      {['city', 'state', 'country'].map((field) => (
+                        <div key={field}>
+                          <label className="block text-sm font-medium text-gray-700 mb-2">
+                            {t(`about.membership.${field}`)} {['city', 'country'].includes(field) && t('about.membership.required')}
+                          </label>
+                          <input
+                            type="text"
+                            name={field}
+                            required={['city', 'country'].includes(field)}
+                            className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
+                            placeholder={t(`about.membership.placeholder_${field}`)}
+                          />
+                        </div>
+                      ))}
                     </div>
 
-                    {/* Interests and Preferences */}
+                    {/* Interests */}
                     <div className="mb-6">
                       <label className="block text-sm font-medium text-gray-700 mb-2">
-                        Areas of Interest (Select all that apply)
+                        {t('about.membership.interests_title')}
                       </label>
                       <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
                         {[
-                          'Ancient Egyptian Art',
-                          'West African Empires',
-                          'Contemporary African Art',
-                          'Traditional Textiles',
-                          'Musical Instruments',
-                          'Archaeological Artifacts',
-                          'Educational Programs',
-                          'Cultural Events'
+                          'interest_egypt',
+                          'interest_west_africa',
+                          'interest_contemporary',
+                          'interest_textiles',
+                          'interest_music',
+                          'interest_archaeology',
+                          'interest_education',
+                          'interest_events'
                         ].map((interest) => (
                           <label key={interest} className="flex items-center">
-                            <input
-                              type="checkbox"
-                              name="interests"
-                              value={interest}
-                              className="mr-2"
-                            />
-                            <span className="text-sm text-gray-700">{interest}</span>
+                            <input type="checkbox" name="interests" value={interest} className="mr-2" />
+                            <span className="text-sm text-gray-700">{t(`about.membership.${interest}`)}</span>
                           </label>
                         ))}
                       </div>
@@ -562,50 +513,36 @@ export default function About() {
                     {/* Special Requests */}
                     <div className="mb-6">
                       <label className="block text-sm font-medium text-gray-700 mb-2">
-                        Special Requests or Comments
+                        {t('about.membership.special_requests')}
                       </label>
                       <textarea
                         name="comments"
                         rows={4}
                         maxLength={500}
                         className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent"
-                        placeholder="Any special requests, accessibility needs, or additional comments (max 500 characters)"
+                        placeholder={t('about.membership.placeholder_comments')}
                       ></textarea>
-                      <p className="text-xs text-gray-500 mt-1">Maximum 500 characters</p>
+                      <p className="text-xs text-gray-500 mt-1">{t('about.membership.max_characters')}</p>
                     </div>
 
-                    {/* Newsletter Subscription */}
+                    {/* Newsletter */}
                     <div className="mb-6">
                       <label className="flex items-start">
-                        <input
-                          type="checkbox"
-                          name="newsletter_subscription"
-                          value="yes"
-                          defaultChecked
-                          className="mr-3 mt-1"
-                        />
+                        <input type="checkbox" name="newsletter_subscription" value="yes" defaultChecked className="mr-3 mt-1" />
                         <div>
-                          <span className="text-sm font-medium text-gray-700">Subscribe to our newsletter</span>
-                          <p className="text-xs text-gray-500">Receive updates about exhibitions, events, and museum news</p>
+                          <span className="text-sm font-medium text-gray-700">{t('about.membership.newsletter_label')}</span>
+                          <p className="text-xs text-gray-500">{t('about.membership.newsletter_desc')}</p>
                         </div>
                       </label>
                     </div>
 
-                    {/* Terms and Conditions */}
+                    {/* Terms */}
                     <div className="mb-6">
                       <label className="flex items-start">
-                        <input
-                          type="checkbox"
-                          name="terms_accepted"
-                          value="yes"
-                          required
-                          className="mr-3 mt-1"
-                        />
+                        <input type="checkbox" name="terms_accepted" value="yes" required className="mr-3 mt-1" />
                         <div>
-                          <span className="text-sm font-medium text-gray-700">I agree to the terms and conditions *</span>
-                          <p className="text-xs text-gray-500">
-                            By checking this box, you agree to our membership terms, privacy policy, and communication preferences
-                          </p>
+                          <span className="text-sm font-medium text-gray-700">{t('about.membership.terms_label')} {t('about.membership.required')}</span>
+                          <p className="text-xs text-gray-500">{t('about.membership.terms_desc')}</p>
                         </div>
                       </label>
                     </div>
@@ -618,7 +555,7 @@ export default function About() {
                       onClick={closeMembershipModal}
                       className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md flex-1 sm:flex-none"
                     >
-                      Cancel
+                      {t('about.membership.cancel')}
                     </button>
                     <button
                       type="submit"
@@ -628,12 +565,12 @@ export default function About() {
                       {isSubmitting ? (
                         <>
                           <i className="ri-loader-4-line mr-2 animate-spin"></i>
-                          Submitting...
+                          {t('about.membership.submitting')}
                         </>
                       ) : (
                         <>
                           <i className="ri-heart-line mr-2"></i>
-                          Submit Membership Application
+                          {t('about.membership.submit_application')}
                         </>
                       )}
                     </button>

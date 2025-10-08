@@ -211,16 +211,16 @@ const en = {
     }
   },
 
-  about: {
-    title: 'About the Museum',
-    subtitle: 'Learn about our mission, history, and values',
-    mission_title: 'Our Mission',
-    mission_text: 'To preserve, showcase, and celebrate the rich cultural heritage of African civilizations while fostering understanding and appreciation of their contributions to world history.',
-    history_title: 'Our History',
-    history_text: 'Founded in 2018, the Museum of Black Civilizations stands as a testament to the diversity and richness of African cultures throughout history.',
-    values_title: 'Our Values',
-    values_text: 'We are committed to education, preservation, accessibility, and cultural exchange.'
-  },
+  // about: {
+  //   title: 'About the Museum',
+  //   subtitle: 'Learn about our mission, history, and values',
+  //   mission_title: 'Our Mission',
+  //   mission_text: 'To preserve, showcase, and celebrate the rich cultural heritage of African civilizations while fostering understanding and appreciation of their contributions to world history.',
+  //   history_title: 'Our History',
+  //   history_text: 'Founded in 2018, the Museum of Black Civilizations stands as a testament to the diversity and richness of African cultures throughout history.',
+  //   values_title: 'Our Values',
+  //   values_text: 'We are committed to education, preservation, accessibility, and cultural exchange.'
+  // },
 
   contact: {
     title: 'Contact & Visit',
@@ -278,6 +278,162 @@ const en = {
     students: 'Students: 6 500 FCFA',
     children: 'Children: Free',
     seniors: 'Seniors: 7 800 FCFA'
+  },
+
+  about: {
+    title: 'About the Museum',
+    subtitle: 'Learn about our mission, history, and values',
+    mission_title: 'Our Mission',
+    mission_text: 'To preserve, showcase, and celebrate the rich cultural heritage of African civilizations while fostering understanding and appreciation of their contributions to world history.',
+    history_title: 'Our History',
+    history_text: 'Founded in 2018, the Museum of Black Civilizations stands as a testament to the diversity and richness of African cultures throughout history.',
+    values_title: 'Our Values',
+    values_text: 'We are committed to education, preservation, accessibility, and cultural exchange.',
+    
+    // Statistics
+    stats: {
+      artifacts: 'Artifacts',
+      galleries: 'Galleries',
+      annual_visitors: 'Annual Visitors',
+      countries: 'Countries Represented'
+    },
+    
+    // Timeline
+    timeline: {
+      opening_title: '2018 - Grand Opening',
+      opening_desc: 'Official inauguration with international dignitaries and cultural leaders',
+      unesco_title: '2019 - UNESCO Recognition',
+      unesco_desc: 'Recognized as a Category 2 Centre under UNESCO auspices',
+      digital_title: '2020 - Digital Innovation',
+      digital_desc: 'Launch of virtual tours and digital collection access'
+    },
+    
+    // Values Cards
+    values_cards: {
+      education_title: 'Education',
+      education_desc: 'Fostering learning and understanding through innovative educational programs',
+      preservation_title: 'Preservation',
+      preservation_desc: 'Protecting and conserving African cultural heritage for future generations',
+      accessibility_title: 'Accessibility',
+      accessibility_desc: 'Ensuring our collections are accessible to all visitors regardless of ability',
+      exchange_title: 'Cultural Exchange',
+      exchange_desc: 'Building bridges between cultures and promoting global understanding'
+    },
+    
+    // Team Section
+    team: {
+      title: 'Our Leadership Team',
+      subtitle: 'Meet the dedicated professionals who guide our mission',
+      director_name: 'Dr. Aminata Diallo',
+      director_title: 'Museum Director',
+      director_desc: 'Leading cultural preservation initiatives across Africa with over 20 years of experience',
+      curator_name: 'Prof. Kwame Asante',
+      curator_title: 'Chief Curator',
+      curator_desc: 'Renowned expert in African art history and cultural anthropology',
+      education_name: 'Dr. Mamadou Sow',
+      education_title: 'Education Director',
+      education_desc: 'Developing innovative educational programs for diverse audiences'
+    },
+    
+    // Call to Action
+    cta: {
+      title: 'Join Our Mission',
+      subtitle: 'Support the preservation and celebration of African cultural heritage',
+      become_member: 'Become a Member',
+      make_donation: 'Make a Donation'
+    },
+    
+    // Membership Modal
+    membership: {
+      modal_title: 'Museum Membership',
+      modal_subtitle: 'Join our community of cultural heritage supporters',
+      choose_level: 'Choose Your Membership Level',
+      
+      // Tiers
+      individual_name: 'Individual Membership',
+      individual_price: '$50/year',
+      family_name: 'Family Membership',
+      family_price: '$85/year',
+      patron_name: 'Patron Membership',
+      patron_price: '$250/year',
+      
+      // Benefits
+      benefits: {
+        free_admission: 'Free unlimited museum admission',
+        family_admission: 'Free admission for up to 4 family members',
+        priority_booking: 'Priority booking for exhibitions',
+        newsletter: 'Monthly newsletter with exclusive content',
+        discount_10: '10% discount in museum shop',
+        discount_15: '15% discount in museum shop',
+        discount_20: '20% discount in museum shop',
+        members_events: 'Access to members-only events',
+        children_workshop: 'Free children\'s workshop participation',
+        vip_access: 'VIP access to exhibition openings',
+        curator_tours: 'Quarterly curator-led private tours',
+        patron_events: 'Access to exclusive patron events',
+        behind_scenes: 'Annual behind-the-scenes tour',
+        recognition: 'Recognition in annual report'
+      },
+      
+      more_benefits: '+{count} more benefits',
+      
+      // Form Fields
+      first_name: 'First Name',
+      last_name: 'Last Name',
+      email_address: 'Email Address',
+      phone_number: 'Phone Number',
+      address: 'Address',
+      city: 'City',
+      state: 'State/Province',
+      country: 'Country',
+      
+      // Placeholders
+      placeholder_first_name: 'Enter your first name',
+      placeholder_last_name: 'Enter your last name',
+      placeholder_email: 'your.email@example.com',
+      placeholder_phone: '+1 (555) 123-4567',
+      placeholder_address: 'Street address',
+      placeholder_city: 'City',
+      placeholder_state: 'State/Province',
+      placeholder_country: 'Country',
+      placeholder_comments: 'Any special requests, accessibility needs, or additional comments (max 500 characters)',
+      
+      // Interests
+      interests_title: 'Areas of Interest (Select all that apply)',
+      interest_egypt: 'Ancient Egyptian Art',
+      interest_west_africa: 'West African Empires',
+      interest_contemporary: 'Contemporary African Art',
+      interest_textiles: 'Traditional Textiles',
+      interest_music: 'Musical Instruments',
+      interest_archaeology: 'Archaeological Artifacts',
+      interest_education: 'Educational Programs',
+      interest_events: 'Cultural Events',
+      
+      // Additional Fields
+      special_requests: 'Special Requests or Comments',
+      max_characters: 'Maximum 500 characters',
+      newsletter_label: 'Subscribe to our newsletter',
+      newsletter_desc: 'Receive updates about exhibitions, events, and museum news',
+      terms_label: 'I agree to the terms and conditions',
+      terms_desc: 'By checking this box, you agree to our membership terms, privacy policy, and communication preferences',
+      
+      // Buttons
+      cancel: 'Cancel',
+      submitting: 'Submitting...',
+      submit_application: 'Submit Membership Application',
+      
+      // Success Message
+      success_title: 'Membership Application Submitted!',
+      success_message: 'Thank you for your interest in becoming a museum member. We\'ll review your application and contact you within 2-3 business days with membership details and payment instructions.',
+      success_next_title: 'What happens next?',
+      success_step_1: 'You\'ll receive a confirmation email shortly',
+      success_step_2: 'Our membership team will process your application',
+      success_step_3: 'We\'ll send you membership materials and benefits information',
+      success_step_4: 'Your membership card will be mailed within 5-7 business days',
+      
+      // Required indicator
+      required: '*'
+    }
   }
 };
 

@@ -210,16 +210,16 @@ const es = {
     }
   },
 
-  about: {
-    title: 'Acerca del Museo',
-    subtitle: 'Descubra nuestra misión, historia y valores',
-    mission_title: 'Nuestra Misión',
-    mission_text: 'Preservar, presentar y celebrar el rico patrimonio cultural de las civilizaciones africanas mientras fomentamos la comprensión y apreciación de sus contribuciones a la historia mundial.',
-    history_title: 'Nuestra Historia',
-    history_text: 'Fundado en 2018, el Museo de las Civilizaciones Negras refleja la diversidad y riqueza de las culturas africanas a lo largo de la historia.',
-    values_title: 'Nuestros Valores',
-    values_text: 'Nos comprometemos con la educación, preservación, accesibilidad e intercambio cultural.'
-  },
+  // about: {
+  //   title: 'Acerca del Museo',
+  //   subtitle: 'Descubra nuestra misión, historia y valores',
+  //   mission_title: 'Nuestra Misión',
+  //   mission_text: 'Preservar, presentar y celebrar el rico patrimonio cultural de las civilizaciones africanas mientras fomentamos la comprensión y apreciación de sus contribuciones a la historia mundial.',
+  //   history_title: 'Nuestra Historia',
+  //   history_text: 'Fundado en 2018, el Museo de las Civilizaciones Negras refleja la diversidad y riqueza de las culturas africanas a lo largo de la historia.',
+  //   values_title: 'Nuestros Valores',
+  //   values_text: 'Nos comprometemos con la educación, preservación, accesibilidad e intercambio cultural.'
+  // },
 
   contact: {
     title: 'Contacto y Visita',
@@ -277,7 +277,144 @@ const es = {
     students: 'Estudiantes: 6 500 FCFA',
     children: 'Niños: Gratis',
     seniors: 'Adultos mayores: 7 800 FCFA',
-  }
+  },
+
+  about: {
+    title: 'Acerca del Museo',
+    subtitle: 'Descubra nuestra misión, historia y valores',
+    mission_title: 'Nuestra Misión',
+    mission_text: 'Preservar, presentar y celebrar el rico patrimonio cultural de las civilizaciones africanas mientras fomentamos la comprensión y apreciación de sus contribuciones a la historia mundial.',
+    history_title: 'Nuestra Historia',
+    history_text: 'Fundado en 2018, el Museo de las Civilizaciones Negras refleja la diversidad y riqueza de las culturas africanas a lo largo de la historia.',
+    values_title: 'Nuestros Valores',
+    values_text: 'Nos comprometemos con la educación, preservación, accesibilidad e intercambio cultural.',
+
+    // Estadísticas
+    stats: {
+      artifacts: 'Artefactos',
+      galleries: 'Galerías',
+      annual_visitors: 'Visitantes Anuales',
+      countries: 'Países Representados'
+    },
+
+    // Cronología
+    timeline: {
+      opening_title: '2018 - Gran Apertura',
+      opening_desc: 'Inauguración oficial con dignatarios internacionales y líderes culturales',
+      unesco_title: '2019 - Reconocimiento UNESCO',
+      unesco_desc: 'Reconocido como Centro de Categoría 2 bajo la égida de la UNESCO',
+      digital_title: '2020 - Innovación Digital',
+      digital_desc: 'Lanzamiento de recorridos virtuales y acceso a la colección digital'
+    },
+
+    // Tarjetas de Valores
+    values_cards: {
+      education_title: 'Educación',
+      education_desc: 'Fomentar el aprendizaje y la comprensión a través de programas educativos innovadores',
+      preservation_title: 'Preservación',
+      preservation_desc: 'Proteger y conservar el patrimonio cultural africano para las generaciones futuras',
+      accessibility_title: 'Accesibilidad',
+      accessibility_desc: 'Garantizar que nuestras colecciones sean accesibles para todos los visitantes, independientemente de sus capacidades',
+      exchange_title: 'Intercambio Cultural',
+      exchange_desc: 'Construir puentes entre culturas y promover la comprensión global'
+    },
+
+    // Equipo
+    team: {
+      title: 'Nuestro Equipo Directivo',
+      subtitle: 'Conozca a los profesionales dedicados que guían nuestra misión',
+      director_name: 'Dra. Aminata Diallo',
+      director_title: 'Directora del Museo',
+      director_desc: 'Dirige las iniciativas de preservación cultural a lo largo de África con más de 20 años de experiencia',
+      curator_name: 'Prof. Kwame Asante',
+      curator_title: 'Conservador Jefe',
+      curator_desc: 'Experto reconocido en historia del arte africano y antropología cultural',
+      education_name: 'Dr. Mamadou Sow',
+      education_title: 'Directora de Educación',
+      education_desc: 'Desarrolla programas educativos innovadores para públicos diversos'
+    },
+
+    // Llamado a la acción
+    cta: {
+      title: 'Únase a Nuestra Misión',
+      subtitle: 'Apoye la preservación y celebración del patrimonio cultural africano',
+      become_member: 'Convertirse en Miembro',
+      make_donation: 'Hacer una Donación'
+    },
+
+    // Membresía
+    membership: {
+      modal_title: 'Membresía del Museo',
+      modal_subtitle: 'Únase a nuestra comunidad de apoyo al patrimonio cultural',
+      choose_level: 'Elija su Nivel de Membresía',
+      individual_name: 'Membresía Individual',
+      individual_price: '25 000 FCFA/año',
+      family_name: 'Membresía Familiar',
+      family_price: '45 000 FCFA/año',
+      patron_name: 'Membresía Mecenas',
+      patron_price: '125 000 FCFA/año',
+      benefits: {
+        free_admission: 'Entrada ilimitada gratuita al museo',
+        family_admission: 'Entrada gratuita para hasta 4 miembros de la familia',
+        priority_booking: 'Reservas prioritarias para exposiciones',
+        newsletter: 'Boletín mensual con contenido exclusivo',
+        discount_10: '10% de descuento en la tienda del museo',
+        discount_15: '15% de descuento en la tienda del museo',
+        discount_20: '20% de descuento en la tienda del museo',
+        members_events: 'Acceso a eventos exclusivos para miembros',
+        children_workshop: 'Participación gratuita en talleres para niños',
+        vip_access: 'Acceso VIP a inauguraciones de exposiciones',
+        curator_tours: 'Visitas privadas trimestrales guiadas por el conservador',
+        patron_events: 'Acceso a eventos exclusivos para mecenas',
+        behind_scenes: 'Visita anual entre bastidores',
+        recognition: 'Reconocimiento en el informe anual'
+      },
+      more_benefits: '+{count} beneficios adicionales',
+      first_name: 'Nombre',
+      last_name: 'Apellido',
+      email_address: 'Correo Electrónico',
+      phone_number: 'Número de Teléfono',
+      address: 'Dirección',
+      city: 'Ciudad',
+      state: 'Estado/Provincia',
+      country: 'País',
+      placeholder_first_name: 'Ingrese su nombre',
+      placeholder_last_name: 'Ingrese su apellido',
+      placeholder_email: 'su.email@ejemplo.com',
+      placeholder_phone: '+221 77 123 45 67',
+      placeholder_address: 'Dirección postal',
+      placeholder_city: 'Ciudad',
+      placeholder_state: 'Estado/Provincia',
+      placeholder_country: 'País',
+      placeholder_comments: 'Solicitudes especiales, necesidades de accesibilidad o comentarios adicionales (máx. 500 caracteres)',
+      interests_title: 'Áreas de Interés (Seleccione todas las que correspondan)',
+      interest_egypt: 'Arte del Antiguo Egipto',
+      interest_west_africa: 'Imperios de África Occidental',
+      interest_contemporary: 'Arte Africano Contemporáneo',
+      interest_textiles: 'Textiles Tradicionales',
+      interest_music: 'Instrumentos Musicales',
+      interest_archaeology: 'Artefactos Arqueológicos',
+      interest_education: 'Programas Educativos',
+      interest_events: 'Eventos Culturales',
+      special_requests: 'Solicitudes Especiales o Comentarios',
+      max_characters: 'Máximo 500 caracteres',
+      newsletter_label: 'Suscribirse a nuestro boletín',
+      newsletter_desc: 'Reciba actualizaciones sobre exposiciones, eventos y noticias del museo',
+      terms_label: 'Acepto los términos y condiciones',
+      terms_desc: 'Al marcar esta casilla, acepta nuestras condiciones de membresía, política de privacidad y preferencias de comunicación',
+      cancel: 'Cancelar',
+      submitting: 'Enviando...',
+      submit_application: 'Enviar Solicitud de Membresía',
+      success_title: '¡Solicitud de Membresía Enviada!',
+      success_message: 'Gracias por su interés en ser miembro del museo. Revisaremos su solicitud y nos pondremos en contacto en 2-3 días hábiles con detalles de la membresía e instrucciones de pago.',
+      success_next_title: '¿Qué sigue?',
+      success_step_1: 'Recibirá un correo de confirmación pronto',
+      success_step_2: 'Nuestro equipo de membresía procesará su solicitud',
+      success_step_3: 'Le enviaremos materiales de membresía e información sobre beneficios',
+      success_step_4: 'Su tarjeta de miembro se enviará en 5-7 días hábiles',
+      required: '*'
+    }
+  },
 };
 
 export default es;
