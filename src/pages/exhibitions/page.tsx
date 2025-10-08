@@ -240,7 +240,7 @@ export default function Exhibitions() {
               className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 text-base rounded-lg"
             >
               <i className="ri-calendar-line mr-2"></i>
-              {t('book_visit')}
+              {t('exhibition.book_visit')}
             </button>
           ) : (
             <button 
@@ -255,7 +255,7 @@ export default function Exhibitions() {
             onClick={() => openExhibitionModal(exhibition)}
             className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white px-4 py-2 text-base rounded-lg"
           >
-            {t('learn_more')}
+            {t('exhibition.learn_more')}
           </button>
           {exhibition.vrAvailable && (
             <button 
@@ -263,7 +263,7 @@ export default function Exhibitions() {
               className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white px-4 py-2 text-base rounded-lg"
             >
               <i className="ri-vr-box-line mr-2"></i>
-              {t('view_in_vr')}
+              {t('exhibition.view_in_vr')}
             </button>
           )}
         </div>
@@ -278,9 +278,9 @@ export default function Exhibitions() {
       {/* Hero Section */}
       <section className="bg-gradient-to-r from-amber-600 to-amber-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-5xl font-bold mb-6">{t('title')}</h1>
+          <h1 className="text-5xl font-bold mb-6">{t('exhibition.title')}</h1>
           <p className="text-xl max-w-3xl mx-auto">
-            {t('subtitle')}
+            {t('exhibition.subtitle')}
           </p>
         </div>
       </section>
@@ -289,9 +289,9 @@ export default function Exhibitions() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('permanent')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('exhibition.permanent')}</h2>
             <p className="text-xl text-gray-600">
-              Nos expositions principales présentant la collection permanente
+              {t('exhibition.main_exhibitions_description')}
             </p>
           </div>
           
@@ -305,9 +305,9 @@ export default function Exhibitions() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('temporary')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('exhibition.temporary')}</h2>
             <p className="text-xl text-gray-600">
-              Expositions temporaires présentant des collections et thèmes spéciaux
+              {t('exhibition.temporary_exhibitions_description')}
             </p>
           </div>
           
@@ -321,9 +321,9 @@ export default function Exhibitions() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('upcoming')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('exhibition.upcoming')}</h2>
             <p className="text-xl text-gray-600">
-              Expositions passionnantes à venir au musée
+              {t('exhibition.upcoming_exhibitions_description')}
             </p>
           </div>
           
@@ -370,7 +370,7 @@ export default function Exhibitions() {
                         <div className="w-8 h-8 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-2">
                           <i className="ri-calendar-line text-amber-600"></i>
                         </div>
-                        <p className="text-sm font-medium text-gray-900">{t('duration')}</p>
+                        <p className="text-sm font-medium text-gray-900">{t('exhibition.duration')}</p>
                         <p className="text-xs text-gray-600">
                           {selectedExhibition.type === 'permanent' ? 'Permanente' : '6 mois'}
                         </p>
@@ -379,7 +379,7 @@ export default function Exhibitions() {
                         <div className="w-8 h-8 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-2">
                           <i className="ri-group-line text-amber-600"></i>
                         </div>
-                        <p className="text-sm font-medium text-gray-900">{t('visitors')}</p>
+                        <p className="text-sm font-medium text-gray-900">{t('exhibition.visitors')}</p>
                         <p className="text-xs text-gray-600">50 000+</p>
                       </div>
                     </div>
@@ -409,7 +409,7 @@ export default function Exhibitions() {
                     {/* Exhibition Highlights */}
                     {selectedExhibition.highlights && (
                       <div>
-                        <h4 className="text-lg font-semibold text-gray-900 mb-3">{t('highlights')}</h4>
+                        <h4 className="text-lg font-semibold text-gray-900 mb-3">{t('exhibition.highlights')}</h4>
                         <ul className="space-y-2 text-gray-700">
                           {selectedExhibition.highlights.map((highlight, index) => (
                             <li key={index} className="flex items-start">
@@ -423,19 +423,19 @@ export default function Exhibitions() {
 
                     {/* Visit Information */}
                     <div className="bg-amber-50 rounded-lg p-4">
-                      <h4 className="font-medium text-gray-900 mb-3">{t('visit_info')}</h4>
+                      <h4 className="font-medium text-gray-900 mb-3">{t('exhibition.visit_info')}</h4>
                       <div className="space-y-2 text-sm text-gray-700">
                         <div className="flex items-center">
                           <i className="ri-time-line text-amber-600 mr-2"></i>
-                          <span>{t('opening_hours')}: 9h00 - 18h00 tous les jours</span>
+                          <span>{t('exhibition.opening_hours')}: {t('exhibition.opening_hours_detail')}</span>
                         </div>
                         <div className="flex items-center">
                           <i className="ri-map-pin-line text-amber-600 mr-2"></i>
-                          <span>{t('location')}: Rez-de-chaussée, Galerie principale</span>
+                          <span>{t('exhibition.location')}: {t('exhibition.location_detail')}</span>
                         </div>
                         <div className="flex items-center">
                           <i className="ri-ticket-line text-amber-600 mr-2"></i>
-                          <span>{t('admission')}: {t('included_with_general')}</span>
+                          <span>{t('exhibition.admission')}: {t('exhibition.included_with_general')}</span>
                         </div>
                       </div>
                     </div>
@@ -447,7 +447,7 @@ export default function Exhibitions() {
                         className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-amber-600 text-white hover:bg-amber-700 px-6 py-3 rounded-md flex-1"
                       >
                         <i className="ri-calendar-line mr-2"></i>
-                        {t('plan_visit')}
+                        {t('exhibition.plan_visit')}
                       </button>
                       {selectedExhibition.vrAvailable && (
                         <button 
@@ -455,7 +455,7 @@ export default function Exhibitions() {
                           className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white px-6 py-3 rounded-md"
                         >
                           <i className="ri-vr-box-line mr-2"></i>
-                          {t('view_in_vr')}
+                          {t('exhibition.view_in_vr')}
                         </button>
                       )}
                       <button 
@@ -476,7 +476,7 @@ export default function Exhibitions() {
                         className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md"
                       >
                         <i className="ri-share-line mr-2"></i>
-                        {t('share')}
+                        {t('exhibition.share')}
                       </button>
                     </div>
                   </div>
@@ -501,7 +501,7 @@ export default function Exhibitions() {
                     <i className="ri-vr-box-line text-2xl text-purple-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900">Expérience de Réalité Virtuelle</h2>
+                    <h2 className="text-xl font-bold text-gray-900">{t('exhibition.vr_experience_title')}</h2>
                     <p className="text-gray-600">{selectedExhibition.title}</p>
                   </div>
                 </div>
@@ -533,8 +533,8 @@ export default function Exhibitions() {
                             <i className="ri-play-line text-xl"></i>
                           </button>
                           <div className="text-sm">
-                            <p className="font-medium">Visite Virtuelle 360°</p>
-                            <p className="text-gray-300">Utilisez la souris pour regarder autour</p>
+                            <p className="font-medium">{t('exhibition.vr_view_title')}</p>
+                            <p className="text-gray-300">{t('exhibition.vr_view_instructions')}</p>
                           </div>
                         </div>
                         <div className="flex items-center space-x-2">
@@ -565,45 +565,45 @@ export default function Exhibitions() {
                 {/* VR Instructions and Features */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-gray-50 rounded-lg p-4">
-                    <h4 className="font-medium text-gray-900 mb-3">Contrôles VR</h4>
+                    <h4 className="font-medium text-gray-900 mb-3">{t('exhibition.vr_controls_title')}</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       <li className="flex items-center">
                         <i className="ri-mouse-line text-purple-600 mr-2"></i>
-                        Glisser pour regarder autour
+                        {t('exhibition.vr_control_drag')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-zoom-in-line text-purple-600 mr-2"></i>
-                        Défiler pour zoomer
+                        {t('exhibition.vr_control_zoom')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-cursor-line text-purple-600 mr-2"></i>
-                        Cliquer sur les points d'intérêt
+                        {t('exhibition.vr_control_click')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-fullscreen-line text-purple-600 mr-2"></i>
-                        Plein écran pour une meilleure expérience
+                        {t('exhibition.vr_control_fullscreen')}
                       </li>
                     </ul>
                   </div>
                   
                   <div className="bg-purple-50 rounded-lg p-4">
-                    <h4 className="font-medium text-gray-900 mb-3">Fonctionnalités VR</h4>
+                    <h4 className="font-medium text-gray-900 mb-3">{t('exhibition.vr_features_title')}</h4>
                     <ul className="space-y-2 text-sm text-gray-700">
                       <li className="flex items-center">
                         <i className="ri-check-line text-purple-600 mr-2"></i>
-                        Navigation immersive à 360°
+                        {t('exhibition.vr_feature_navigation')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-purple-600 mr-2"></i>
-                        Points d'information interactifs
+                        {t('exhibition.vr_feature_info_points')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-purple-600 mr-2"></i>
-                        Guide audio intégré
+                        {t('exhibition.vr_feature_audio_guide')}
                       </li>
                       <li className="flex items-center">
                         <i className="ri-check-line text-purple-600 mr-2"></i>
-                        Compatible casques VR
+                        {t('exhibition.vr_feature_vr_headset')}
                       </li>
                     </ul>
                   </div>
@@ -613,11 +613,11 @@ export default function Exhibitions() {
                 <div className="flex gap-3 mt-6">
                   <button className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer bg-purple-600 text-white hover:bg-purple-700 px-6 py-3 rounded-md flex-1">
                     <i className="ri-play-line mr-2"></i>
-                    Démarrer l'Expérience VR
+                    {t('exhibition.vr_button_start')}
                   </button>
                   <button className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md">
                     <i className="ri-headphone-line mr-2"></i>
-                    Guide Audio
+                    {t('exhibition.vr_button_audio_guide')}
                   </button>
                 </div>
               </div>
@@ -640,7 +640,7 @@ export default function Exhibitions() {
                     <i className="ri-calendar-line text-2xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900">Book Your Visit</h2>
+                    <h2 className="text-xl font-bold text-gray-900">{t('exhibition.booking_title')}</h2>
                     <p className="text-gray-600">{selectedExhibition.title}</p>
                   </div>
                 </div>
@@ -659,8 +659,8 @@ export default function Exhibitions() {
                     <div className="w-16 h-16 flex items-center justify-center bg-green-100 rounded-full mx-auto mb-4">
                       <i className="ri-check-line text-3xl text-green-600"></i>
                     </div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-2">Booking Confirmed!</h3>
-                    <p className="text-gray-600">Your visit has been successfully booked. You will receive a confirmation email shortly.</p>
+                    <h3 className="text-xl font-semibold text-gray-900 mb-2">{t('exhibition.booking_confirmed')}</h3>
+                    <p className="text-gray-600">{t('exhibition.booking_success_message')}</p>
                   </div>
                 ) : (
                   <form id="booking-form" onSubmit={handleBookingSubmit} data-readdy-form>
@@ -668,7 +668,7 @@ export default function Exhibitions() {
                       {/* Personal Information */}
                       <div>
                         <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-2">
-                          First Name *
+                          {t('exhibition.first_name')} *
                         </label>
                         <input
                           type="text"
@@ -676,13 +676,13 @@ export default function Exhibitions() {
                           name="firstName"
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                          placeholder="Enter your first name"
+                          placeholder={t('exhibition.first_name_placeholder')}
                         />
                       </div>
 
                       <div>
                         <label htmlFor="lastName" className="block text-sm font-medium text-gray-700 mb-2">
-                          Last Name *
+                          {t('exhibition.last_name')} *
                         </label>
                         <input
                           type="text"
@@ -690,13 +690,13 @@ export default function Exhibitions() {
                           name="lastName"
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                          placeholder="Enter your last name"
+                          placeholder={t('exhibition.last_name_placeholder')}
                         />
                       </div>
 
                       <div>
                         <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                          Email Address *
+                          {t('exhibition.email_address')} *
                         </label>
                         <input
                           type="email"
@@ -704,13 +704,13 @@ export default function Exhibitions() {
                           name="email"
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                          placeholder="Enter your email"
+                          placeholder={t('exhibition.email_placeholder')}
                         />
                       </div>
 
                       <div>
                         <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-2">
-                          Phone Number
+                          {t('exhibition.phone_number')}
                         </label>
                         <input
                           type="tel"
@@ -724,7 +724,7 @@ export default function Exhibitions() {
                       {/* Visit Details */}
                       <div>
                         <label htmlFor="visitDate" className="block text-sm font-medium text-gray-700 mb-2">
-                          Preferred Visit Date *
+                          {t('exhibition.visit_date')} *
                         </label>
                         <input
                           type="date"
@@ -738,7 +738,7 @@ export default function Exhibitions() {
 
                       <div>
                         <label htmlFor="visitTime" className="block text-sm font-medium text-gray-700 mb-2">
-                          Preferred Time *
+                          {t('exhibition.visit_time')} *
                         </label>
                         <select
                           id="visitTime"
@@ -746,22 +746,22 @@ export default function Exhibitions() {
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm pr-8"
                         >
-                          <option value="">Select time</option>
-                          <option value="9:00 AM">9:00 AM</option>
-                          <option value="10:00 AM">10:00 AM</option>
-                          <option value="11:00 AM">11:00 AM</option>
-                          <option value="12:00 PM">12:00 PM</option>
-                          <option value="1:00 PM">1:00 PM</option>
-                          <option value="2:00 PM">2:00 PM</option>
-                          <option value="3:00 PM">3:00 PM</option>
-                          <option value="4:00 PM">4:00 PM</option>
-                          <option value="5:00 PM">5:00 PM</option>
+                          <option value="">{t('exhibition.select_time')}</option>
+                          <option value={t('exhibition.time_9_00')}>{t('exhibition.time_9_00')}</option>
+                          <option value={t('exhibition.time_10_00')}>{t('exhibition.time_10_00')}</option>
+                          <option value={t('exhibition.time_11_00')}>{t('exhibition.time_11_00')}</option>
+                          <option value={t('exhibition.time_12_00')}>{t('exhibition.time_12_00')}</option>
+                          <option value={t('exhibition.time_13_00')}>{t('exhibition.time_13_00')}</option>
+                          <option value={t('exhibition.time_14_00')}>{t('exhibition.time_14_00')}</option>
+                          <option value={t('exhibition.time_15_00')}>{t('exhibition.time_15_00')}</option>
+                          <option value={t('exhibition.time_16_00')}>{t('exhibition.time_16_00')}</option>
+                          <option value={t('exhibition.time_17_00')}>{t('exhibition.time_17_00')}</option>
                         </select>
                       </div>
 
                       <div>
                         <label htmlFor="groupSize" className="block text-sm font-medium text-gray-700 mb-2">
-                          Group Size *
+                          {t('exhibition.group_size')} *
                         </label>
                         <select
                           id="groupSize"
@@ -769,19 +769,19 @@ export default function Exhibitions() {
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm pr-8"
                         >
-                          <option value="">Select group size</option>
-                          <option value="1">1 person</option>
-                          <option value="2">2 people</option>
-                          <option value="3-5">3-5 people</option>
-                          <option value="6-10">6-10 people</option>
-                          <option value="11-20">11-20 people</option>
-                          <option value="20+">More than 20 people</option>
+                          <option value="">{t('exhibition.select_group_size')}</option>
+                          <option value="1">{t('exhibition.person_1')}</option>
+                          <option value="2">{t('exhibition.people_2')}</option>
+                          <option value="3-5">{t('exhibition.people_3_5')}</option>
+                          <option value="6-10">{t('exhibition.people_6_10')}</option>
+                          <option value="11-20">{t('exhibition.people_11_20')}</option>
+                          <option value="20+">{t('exhibition.people_20_plus')}</option>
                         </select>
                       </div>
 
                       <div>
                         <label htmlFor="ticketType" className="block text-sm font-medium text-gray-700 mb-2">
-                          Ticket Type *
+                          {t('exhibition.ticket_type')} *
                         </label>
                         <select
                           id="ticketType"
@@ -789,12 +789,12 @@ export default function Exhibitions() {
                           required
                           className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm pr-8"
                         >
-                          <option value="">Select ticket type</option>
-                          <option value="Adult - $15">Adult - $15</option>
-                          <option value="Student - $10">Student - $10</option>
-                          <option value="Senior - $12">Senior - $12</option>
-                          <option value="Child - Free">Child - Free</option>
-                          <option value="Group Rate">Group Rate (Contact for pricing)</option>
+                          <option value="">{t('exhibition.select_ticket_type')}</option>
+                          <option value={t('exhibition.ticket_adult')}>{t('exhibition.ticket_adult')}</option>
+                          <option value={t('exhibition.ticket_student')}>{t('exhibition.ticket_student')}</option>
+                          <option value={t('exhibition.ticket_senior')}>{t('exhibition.ticket_senior')}</option>
+                          <option value={t('exhibition.ticket_child')}>{t('exhibition.ticket_child')}</option>
+                          <option value="Group Rate">{t('exhibition.ticket_group')}</option>
                         </select>
                       </div>
                     </div>
@@ -805,7 +805,7 @@ export default function Exhibitions() {
                     {/* Special Requests */}
                     <div className="mt-6">
                       <label htmlFor="specialRequests" className="block text-sm font-medium text-gray-700 mb-2">
-                        Special Requests or Accessibility Needs
+                        {t('exhibition.special_requests')}
                       </label>
                       <textarea
                         id="specialRequests"
@@ -813,9 +813,9 @@ export default function Exhibitions() {
                         rows={3}
                         maxLength={500}
                         className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm resize-none"
-                        placeholder="Please let us know if you have any special requests or accessibility needs..."
+                        placeholder={t('exhibition.special_requests_placeholder')}
                       ></textarea>
-                      <p className="text-xs text-gray-500 mt-1">Maximum 500 characters</p>
+                      <p className="text-xs text-gray-500 mt-1">{t('exhibition.max_characters')}</p>
                     </div>
 
                     {/* Terms and Conditions */}
@@ -828,7 +828,7 @@ export default function Exhibitions() {
                           className="mt-1 mr-3 h-4 w-4 text-amber-600 focus:ring-amber-500 border-gray-300 rounded"
                         />
                         <span className="text-sm text-gray-700">
-                          I agree to the museum's terms and conditions and understand that this booking is subject to availability confirmation. *
+                          {t('exhibition.agree_terms')} *
                         </span>
                       </label>
                     </div>
@@ -837,7 +837,7 @@ export default function Exhibitions() {
                     {submitStatus === 'error' && (
                       <div className="mt-4 p-3 bg-red-50 border border-red-200 rounded-md">
                         <p className="text-sm text-red-600">
-                          There was an error submitting your booking. Please try again.
+                          {t('exhibition.submit_error')}
                         </p>
                       </div>
                     )}
@@ -852,12 +852,12 @@ export default function Exhibitions() {
                         {isSubmitting ? (
                           <>
                             <i className="ri-loader-4-line mr-2 animate-spin"></i>
-                            Submitting...
+                            {t('exhibition.submitting')}
                           </>
                         ) : (
                           <>
                             <i className="ri-calendar-check-line mr-2"></i>
-                            Confirm Booking
+                            {t('exhibition.confirm_booking')}
                           </>
                         )}
                       </button>
@@ -866,7 +866,7 @@ export default function Exhibitions() {
                         onClick={closeBookingModal}
                         className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md"
                       >
-                        Cancel
+                        {t('exhibition.cancel')}
                       </button>
                     </div>
                   </form>
@@ -890,7 +890,7 @@ export default function Exhibitions() {
                     <i className="ri-notification-line text-2xl text-amber-600"></i>
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900">Get Notified</h2>
+                    <h2 className="text-xl font-bold text-gray-900">{t('exhibition.notificationModal.title')}</h2>
                     <p className="text-gray-600">{selectedExhibition.title}</p>
                   </div>
                 </div>
@@ -909,8 +909,8 @@ export default function Exhibitions() {
                     <div className="w-16 h-16 flex items-center justify-center bg-green-100 rounded-full mx-auto mb-4">
                       <i className="ri-check-line text-3xl text-green-600"></i>
                     </div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-2">You're All Set!</h3>
-                    <p className="text-gray-600">We'll notify you when this exhibition opens and when tickets become available.</p>
+                    <h3 className="text-xl font-semibold text-gray-900 mb-2">{t('exhibition.notificationModal.success_title')}</h3>
+                    <p className="text-gray-600">{t('exhibition.notificationModal.success_text')}</p>
                   </div>
                 ) : (
                   <>
@@ -918,7 +918,7 @@ export default function Exhibitions() {
                     <div className="mb-6 p-4 bg-gray-50 rounded-lg">
                       <div className="flex items-center mb-2">
                         <span className="px-2 py-1 bg-purple-100 text-purple-800 text-xs font-medium rounded-full mr-2">
-                          Upcoming
+                          {t('exhibition.notificationModal.upcoming_label')}
                         </span>
                         <span className="text-sm text-gray-600">
                           Opens {formatDate(selectedExhibition.startDate)}
@@ -933,7 +933,7 @@ export default function Exhibitions() {
                       <div className="space-y-4">
                         <div>
                           <label htmlFor="notifyFirstName" className="block text-sm font-medium text-gray-700 mb-2">
-                            First Name *
+                            {t('exhibition.notificationModal.first_name')}
                           </label>
                           <input
                             type="text"
@@ -941,13 +941,13 @@ export default function Exhibitions() {
                             name="firstName"
                             required
                             className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                            placeholder="Enter your first name"
+                            placeholder={t('exhibition.first_name_placeholder')}
                           />
                         </div>
 
                         <div>
                           <label htmlFor="notifyLastName" className="block text-sm font-medium text-gray-700 mb-2">
-                            Last Name *
+                            {t('exhibition.notificationModal.last_name')}
                           </label>
                           <input
                             type="text"
@@ -955,13 +955,13 @@ export default function Exhibitions() {
                             name="lastName"
                             required
                             className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                            placeholder="Enter your last name"
+                            placeholder={t('exhibition.last_name_placeholder')}
                           />
                         </div>
 
                         <div>
                           <label htmlFor="notifyEmail" className="block text-sm font-medium text-gray-700 mb-2">
-                            Email Address *
+                            {t('exhibition.notificationModal.email')}
                           </label>
                           <input
                             type="email"
@@ -969,27 +969,27 @@ export default function Exhibitions() {
                             name="email"
                             required
                             className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                            placeholder="Enter your email"
+                            placeholder={t('exhibition.email_placeholder')}
                           />
                         </div>
 
                         <div>
                           <label htmlFor="notifyPhone" className="block text-sm font-medium text-gray-700 mb-2">
-                            Phone Number (Optional)
+                            {t('exhibition.notificationModal.phone')}
                           </label>
                           <input
                             type="tel"
                             id="notifyPhone"
                             name="phone"
                             className="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm"
-                            placeholder="Enter your phone number"
+                            placeholder={t('exhibition.phone_placeholder')}
                           />
                         </div>
 
                         {/* Notification Preferences */}
                         <div>
                           <label className="block text-sm font-medium text-gray-700 mb-3">
-                            Notification Preferences *
+                            {t('exhibition.notificationModal.notification_label')}
                           </label>
                           <div className="space-y-2">
                             <label className="flex items-center">
@@ -999,7 +999,7 @@ export default function Exhibitions() {
                                 value="Exhibition Opening"
                                 className="mr-3 h-4 w-4 text-amber-600 focus:ring-amber-500 border-gray-300 rounded"
                               />
-                              <span className="text-sm text-gray-700">Notify me when the exhibition opens</span>
+                              <span className="text-sm text-gray-700">{t('exhibition.notificationModal.notify_opening')}</span>
                             </label>
                             <label className="flex items-center">
                               <input
@@ -1008,7 +1008,7 @@ export default function Exhibitions() {
                                 value="Ticket Availability"
                                 className="mr-3 h-4 w-4 text-amber-600 focus:ring-amber-500 border-gray-300 rounded"
                               />
-                              <span className="text-sm text-gray-700">Notify me when tickets become available</span>
+                              <span className="text-sm text-gray-700">{t('exhibition.notificationModal.notify_tickets')}</span>
                             </label>
                             <label className="flex items-center">
                               <input
@@ -1017,7 +1017,7 @@ export default function Exhibitions() {
                                 value="Special Events"
                                 className="mr-3 h-4 w-4 text-amber-600 focus:ring-amber-500 border-gray-300 rounded"
                               />
-                              <span className="text-sm text-gray-700">Notify me about special events and programs</span>
+                              <span className="text-sm text-gray-700">{t('exhibition.notificationModal.notify_events')}</span>
                             </label>
                           </div>
                         </div>
@@ -1031,7 +1031,7 @@ export default function Exhibitions() {
                       {submitStatus === 'error' && (
                         <div className="mt-4 p-3 bg-red-50 border border-red-200 rounded-md">
                           <p className="text-sm text-red-600">
-                            There was an error submitting your request. Please try again.
+                            {t('exhibition.notificationModal.submit_error')}
                           </p>
                         </div>
                       )}
@@ -1046,12 +1046,12 @@ export default function Exhibitions() {
                           {isSubmitting ? (
                             <>
                               <i className="ri-loader-4-line mr-2 animate-spin"></i>
-                              Submitting...
+                              {t('exhibition.submitting')}
                             </>
                           ) : (
                             <>
                               <i className="ri-notification-check-line mr-2"></i>
-                              Subscribe to Notifications
+                              {t('exhibition.notificationModal.submit_button')}
                             </>
                           )}
                         </button>
@@ -1060,7 +1060,7 @@ export default function Exhibitions() {
                           onClick={closeNotificationModal}
                           className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-gray-300 text-gray-700 hover:bg-gray-50 px-6 py-3 rounded-md"
                         >
-                          Cancel
+                          {t('exhibition.notificationModal.cancel_button')}
                         </button>
                       </div>
                     </form>
@@ -1088,7 +1088,7 @@ export default function Exhibitions() {
                   onClick={() => openExhibitionModal(featuredExhibitions[0])}
                   className="inline-flex items-center justify-center font-medium transition-colors duration-200 whitespace-nowrap cursor-pointer border-2 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-white px-4 py-2 text-base rounded-lg"
                 >
-                  Learn More
+                  {t('home.learn_more')}
                 </button>
                 {/* ... other buttons ... */}
               </div>
