@@ -25,7 +25,8 @@ export default function Header() {
   const languages = [
     { code: 'fr', name: 'Français', flag: '🇫🇷', dir: 'ltr' },
     { code: 'en', name: 'English', flag: '🇬🇧', dir: 'ltr' },
-    { code: 'wo', name: 'Wolof', flag: '🇸🇳', dir: 'ltr' }
+    { code: 'wo', name: 'Wolof', flag: '🇸🇳', dir: 'ltr' },
+    { code: 'es', name: 'Español', flag: '🇪🇸', dir: 'ltr' }
   ];
 
 
