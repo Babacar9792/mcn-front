@@ -146,7 +146,7 @@ export default function About() {
             </div>
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Museum%20of%20Black%20Civilizations%20exterior%20building%2C%20modern%20African%20architecture%2C%20cultural%20institution%2C%20Dakar%20Senegal%2C%20grand%20entrance%2C%20visitors%20approaching%2C%20cultural%20heritage%20building%2C%20prestigious%20museum&width=600&height=400&seq=about001&orientation=landscape"
+                src="src\assets\mcn_nuit.png"
                 alt={t('about.mission_title')}
                 className="w-full h-full object-cover object-top"
               />
@@ -161,7 +161,7 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="h-96 overflow-hidden rounded-xl">
               <img 
-                src="https://readdy.ai/api/search-image?query=Museum%20construction%20and%20development%2C%20African%20cultural%20institution%20building%20process%2C%20architectural%20progress%2C%20cultural%20heritage%20preservation%2C%20museum%20establishment%2C%20historical%20documentation&width=600&height=400&seq=about002&orientation=landscape"
+                src="src\assets\histoire.jpg"
                 alt={t('about.history_title')}
                 className="w-full h-full object-cover object-top"
               />
@@ -263,7 +263,7 @@ export default function About() {
             <div className="bg-white rounded-xl p-6 text-center shadow-lg">
               <div className="w-24 h-24 mx-auto mb-4 overflow-hidden rounded-full">
                 <img 
-                  src="https://readdy.ai/api/search-image?query=Professional%20African%20museum%20director%20portrait%2C%20cultural%20leader%2C%20academic%20professional%2C%20museum%20leadership%2C%20cultural%20heritage%20expert%2C%20formal%20business%20portrait&width=200&height=200&seq=team001&orientation=squarish"
+                  src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtcTR33hEBhMqy4it6kdnv-ytlkgXvvYw7uCTX47NkBo0bXxRDW8K9ttkFHsUl0Yl-NGC_DGyMJKlZtUsprUcpT-pzwwb4bS8GiGyCRksP"
                   alt={t('about.team.director_name')}
                   className="w-full h-full object-cover object-top"
                 />

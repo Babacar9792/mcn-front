@@ -323,7 +323,7 @@ const wo = {
     team: {
       title: 'Seen ekip bu mag',
       subtitle: 'Xam nit ñi di liggéey ci seen liggéey',
-      director_name: 'Dr. Aminata Diallo',
+      director_name: 'Hamady Bocoum',
       director_title: 'Boroom Musée bi',
       director_desc: 'Di toog ci aar cosaan ci Afrig ak 20 at yu jëm ci xam-xam',
       curator_name: 'Prof. Kwame Asante',
