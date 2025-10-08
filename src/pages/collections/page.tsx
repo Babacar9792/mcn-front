@@ -40,23 +40,23 @@ export default function Collections() {
   const [shareSuccess, setShareSuccess] = useState('');
 
   const categories = [
-    { value: 'all', label: t('all_categories') },
-    { value: 'sculpture', label: t('sculpture') },
-    { value: 'painting', label: t('painting') },
-    { value: 'textile', label: t('textile') },
-    { value: 'jewelry', label: t('jewelry') },
-    { value: 'pottery', label: t('pottery') },
-    { value: 'mask', label: t('mask') }
+    { value: 'all', label: t('collections.all_categories') },
+    { value: 'sculpture', label: t('collections.sculpture') },
+    { value: 'painting', label: t('collections.painting') },
+    { value: 'textile', label: t('collections.textile') },
+    { value: 'jewelry', label: t('collections.jewelry') },
+    { value: 'pottery', label: t('collections.pottery') },
+    { value: 'mask', label: t('collections.mask') }
   ];
 
   const civilizations = [
-    { value: 'all', label: t('all_civilizations') },
-    { value: 'Ancient Egypt', label: t('ancient_egypt') },
-    { value: 'Nubia', label: t('nubia') },
-    { value: 'Mali Empire', label: t('mali_empire') },
-    { value: 'Songhai', label: t('songhai') },
-    { value: 'Ethiopia', label: t('ethiopia') },
-    { value: 'Yoruba', label: t('yoruba') }
+    { value: 'all', label: t('collections.all_civilizations') },
+    { value: 'Ancient Egypt', label: t('collections.ancient_egypt') },
+    { value: 'Nubia', label: t('collections.nubia') },
+    { value: 'Mali Empire', label: t('collections.mali_empire') },
+    { value: 'Songhai', label: t('collections.songhai') },
+    { value: 'Ethiopia', label: t('collections.ethiopia') },
+    { value: 'Yoruba', label: t('collections.yoruba') }
   ];
 
   const filteredArtworks = useMemo(() => {
