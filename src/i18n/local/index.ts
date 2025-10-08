@@ -1,25 +1,34 @@
-const modules = import.meta.glob('./*/*.ts', { eager: true });
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector';
+import enCommon from './en/common';
+import frCommon from './fr/common';
+import enArtworks from './en/artworks';
+import frArtworks from './fr/artworks';
 
-const messages: Record<string, { translation: Record<string, string> }> = {};
+export const resources = {
+  fr: { 
+    translation: { 
+      ...frCommon,
+      ...frArtworks
+    } 
+  },
+  en: { 
+    translation: { 
+      ...enCommon,
+      ...enArtworks
+    } 
+  },
+};
 
-Object.keys(modules).forEach((path) => {
-  const match = path.match(/\.\/([^/]+)\/([^/]+)\.ts$/);
-  if (match) {
-    const [, lang] = match;
-    const module = modules[path] as { default?: Record<string, string> };
-    
-    if (!messages[lang]) {
-      messages[lang] = { translation: {} };
-    }
-    
-    // 合并翻译内容
-    if (module.default) {
-      messages[lang].translation = {
-        ...messages[lang].translation,
-        ...module.default
-      };
-    }
-  }
-});
+i18n
+  .use(LanguageDetector)
+  .use(initReactI18next)
+  .init({
+    resources,
+    fallbackLng: 'fr',
+    debug: false,
+    interpolation: { escapeValue: false }
+  });
 
-export default messages; 
+export default i18n;
