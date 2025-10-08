@@ -210,16 +210,16 @@ const fr = {
     }
   },
 
-  about: {
-    title: 'À Propos du Musée',
-    subtitle: 'Découvrez notre mission, notre histoire et nos valeurs',
-    mission_title: 'Notre Mission',
-    mission_text: 'Préserver, présenter et célébrer le riche patrimoine culturel des civilisations africaines tout en favorisant la compréhension et l\'appréciation de leurs contributions à l\'histoire mondiale.',
-    history_title: 'Notre Histoire',
-    history_text: 'Fondé en 2018, le Musée des Civilisations Noires témoigne de la diversité et de la richesse des cultures africaines à travers l\'histoire.',
-    values_title: 'Nos Valeurs',
-    values_text: 'Nous nous engageons pour l\'éducation, la préservation, l\'accessibilité et l\'échange culturel.'
-  },
+  // about: {
+  //   title: 'À Propos du Musée',
+  //   subtitle: 'Découvrez notre mission, notre histoire et nos valeurs',
+  //   mission_title: 'Notre Mission',
+  //   mission_text: 'Préserver, présenter et célébrer le riche patrimoine culturel des civilisations africaines tout en favorisant la compréhension et l\'appréciation de leurs contributions à l\'histoire mondiale.',
+  //   history_title: 'Notre Histoire',
+  //   history_text: 'Fondé en 2018, le Musée des Civilisations Noires témoigne de la diversité et de la richesse des cultures africaines à travers l\'histoire.',
+  //   values_title: 'Nos Valeurs',
+  //   values_text: 'Nous nous engageons pour l\'éducation, la préservation, l\'accessibilité et l\'échange culturel.'
+  // },
 
   contact: {
     title: 'Contact et Visite',
@@ -277,6 +277,161 @@ const fr = {
     students: 'Étudiants : 6 500 FCFA',
     children: 'Enfants : Gratuit',
     seniors: 'Seniors : 7 800 FCFA',
+  },
+  about: {
+    title: 'À Propos du Musée',
+    subtitle: 'Découvrez notre mission, notre histoire et nos valeurs',
+    mission_title: 'Notre Mission',
+    mission_text: 'Préserver, présenter et célébrer le riche patrimoine culturel des civilisations africaines tout en favorisant la compréhension et l\'appréciation de leurs contributions à l\'histoire mondiale.',
+    history_title: 'Notre Histoire',
+    history_text: 'Fondé en 2018, le Musée des Civilisations Noires témoigne de la diversité et de la richesse des cultures africaines à travers l\'histoire.',
+    values_title: 'Nos Valeurs',
+    values_text: 'Nous nous engageons pour l\'éducation, la préservation, l\'accessibilité et l\'échange culturel.',
+    
+    // Statistiques
+    stats: {
+      artifacts: 'Artefacts',
+      galleries: 'Galeries',
+      annual_visitors: 'Visiteurs Annuels',
+      countries: 'Pays Représentés'
+    },
+    
+    // Chronologie
+    timeline: {
+      opening_title: '2018 - Grande Ouverture',
+      opening_desc: 'Inauguration officielle avec des dignitaires internationaux et des leaders culturels',
+      unesco_title: '2019 - Reconnaissance UNESCO',
+      unesco_desc: 'Reconnu comme Centre de Catégorie 2 sous l\'égide de l\'UNESCO',
+      digital_title: '2020 - Innovation Numérique',
+      digital_desc: 'Lancement des visites virtuelles et de l\'accès à la collection numérique'
+    },
+    
+    // Cartes Valeurs
+    values_cards: {
+      education_title: 'Éducation',
+      education_desc: 'Favoriser l\'apprentissage et la compréhension à travers des programmes éducatifs innovants',
+      preservation_title: 'Préservation',
+      preservation_desc: 'Protéger et conserver le patrimoine culturel africain pour les générations futures',
+      accessibility_title: 'Accessibilité',
+      accessibility_desc: 'Garantir que nos collections soient accessibles à tous les visiteurs, quelle que soit leur capacité',
+      exchange_title: 'Échange Culturel',
+      exchange_desc: 'Construire des ponts entre les cultures et promouvoir la compréhension mondiale'
+    },
+    
+    // Section Équipe
+    team: {
+      title: 'Notre Équipe Dirigeante',
+      subtitle: 'Rencontrez les professionnels dévoués qui guident notre mission',
+      director_name: 'Dr. Aminata Diallo',
+      director_title: 'Directrice du Musée',
+      director_desc: 'Dirige les initiatives de préservation culturelle à travers l\'Afrique avec plus de 20 ans d\'expérience',
+      curator_name: 'Prof. Kwame Asante',
+      curator_title: 'Conservateur en Chef',
+      curator_desc: 'Expert renommé en histoire de l\'art africain et anthropologie culturelle',
+      education_name: 'Dr. Mamadou Sow',
+      education_title: 'Directrice de l\'Éducation',
+      education_desc: 'Développe des programmes éducatifs innovants pour des publics diversifiés'
+    },
+    
+    // Appel à l'Action
+    cta: {
+      title: 'Rejoignez Notre Mission',
+      subtitle: 'Soutenez la préservation et la célébration du patrimoine culturel africain',
+      become_member: 'Devenir Membre',
+      make_donation: 'Faire un Don'
+    },
+    
+    // Modal Adhésion
+    membership: {
+      modal_title: 'Adhésion au Musée',
+      modal_subtitle: 'Rejoignez notre communauté de soutiens du patrimoine culturel',
+      choose_level: 'Choisissez Votre Niveau d\'Adhésion',
+      
+      // Niveaux
+      individual_name: 'Adhésion Individuelle',
+      individual_price: '25 000 FCFA/an',
+      family_name: 'Adhésion Famille',
+      family_price: '45 000 FCFA/an',
+      patron_name: 'Adhésion Mécène',
+      patron_price: '125 000 FCFA/an',
+      
+      // Avantages
+      benefits: {
+        free_admission: 'Entrée gratuite illimitée au musée',
+        family_admission: 'Entrée gratuite pour jusqu\'à 4 membres de la famille',
+        priority_booking: 'Réservation prioritaire pour les expositions',
+        newsletter: 'Newsletter mensuelle avec contenu exclusif',
+        discount_10: '10% de réduction à la boutique du musée',
+        discount_15: '15% de réduction à la boutique du musée',
+        discount_20: '20% de réduction à la boutique du musée',
+        members_events: 'Accès aux événements réservés aux membres',
+        children_workshop: 'Participation gratuite aux ateliers pour enfants',
+        vip_access: 'Accès VIP aux vernissages d\'expositions',
+        curator_tours: 'Visites privées trimestrielles guidées par le conservateur',
+        patron_events: 'Accès aux événements exclusifs pour mécènes',
+        behind_scenes: 'Visite annuelle des coulisses',
+        recognition: 'Reconnaissance dans le rapport annuel'
+      },
+      
+      more_benefits: '+{count} autres avantages',
+      
+      // Champs de Formulaire
+      first_name: 'Prénom',
+      last_name: 'Nom',
+      email_address: 'Adresse Email',
+      phone_number: 'Numéro de Téléphone',
+      address: 'Adresse',
+      city: 'Ville',
+      state: 'État/Province',
+      country: 'Pays',
+      
+      // Placeholders
+      placeholder_first_name: 'Entrez votre prénom',
+      placeholder_last_name: 'Entrez votre nom',
+      placeholder_email: 'votre.email@exemple.com',
+      placeholder_phone: '+221 77 123 45 67',
+      placeholder_address: 'Adresse postale',
+      placeholder_city: 'Ville',
+      placeholder_state: 'État/Province',
+      placeholder_country: 'Pays',
+      placeholder_comments: 'Demandes spéciales, besoins d\'accessibilité ou commentaires supplémentaires (max 500 caractères)',
+      
+      // Centres d'Intérêt
+      interests_title: 'Centres d\'Intérêt (Sélectionnez tous ceux qui s\'appliquent)',
+      interest_egypt: 'Art de l\'Égypte Antique',
+      interest_west_africa: 'Empires d\'Afrique de l\'Ouest',
+      interest_contemporary: 'Art Africain Contemporain',
+      interest_textiles: 'Textiles Traditionnels',
+      interest_music: 'Instruments de Musique',
+      interest_archaeology: 'Artefacts Archéologiques',
+      interest_education: 'Programmes Éducatifs',
+      interest_events: 'Événements Culturels',
+      
+      // Champs Supplémentaires
+      special_requests: 'Demandes Spéciales ou Commentaires',
+      max_characters: 'Maximum 500 caractères',
+      newsletter_label: 'S\'abonner à notre newsletter',
+      newsletter_desc: 'Recevez des mises à jour sur les expositions, événements et actualités du musée',
+      terms_label: 'J\'accepte les conditions générales',
+      terms_desc: 'En cochant cette case, vous acceptez nos conditions d\'adhésion, notre politique de confidentialité et nos préférences de communication',
+      
+      // Boutons
+      cancel: 'Annuler',
+      submitting: 'Envoi en cours...',
+      submit_application: 'Soumettre la Demande d\'Adhésion',
+      
+      // Message de Succès
+      success_title: 'Demande d\'Adhésion Soumise !',
+      success_message: 'Merci de votre intérêt pour devenir membre du musée. Nous examinerons votre demande et vous contacterons dans 2-3 jours ouvrables avec les détails de l\'adhésion et les instructions de paiement.',
+      success_next_title: 'Que se passe-t-il ensuite ?',
+      success_step_1: 'Vous recevrez bientôt un email de confirmation',
+      success_step_2: 'Notre équipe d\'adhésion traitera votre demande',
+      success_step_3: 'Nous vous enverrons le matériel d\'adhésion et les informations sur les avantages',
+      success_step_4: 'Votre carte de membre sera envoyée dans 5-7 jours ouvrables',
+      
+      // Indicateur requis
+      required: '*'
+    }
   }
 };
 
