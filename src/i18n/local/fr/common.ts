@@ -28,7 +28,9 @@ const fr = {
     admission: 'Admission',
     location: 'Localisation',
     book_tickets: 'Réserver des Billets',
-    learn_more: 'En Savoir Plus'
+    learn_more: 'En Savoir Plus',
+    description: 'Découvrez nos expositions actuelles mettant en valeur la diversité et la richesse des civilisations africaines',
+    work: 'Explorez certaines de nos pièces les plus précieuses provenant des civilisations africaines'
   },
 
   collections: {
@@ -55,7 +57,7 @@ const fr = {
     share: 'Partager'
   },
 
-  exhibitions: {
+  exhibition: {
     title: 'Expositions',
     subtitle: 'Découvrez nos expositions actuelles et à venir',
     permanent: 'Expositions Permanentes',
@@ -74,7 +76,9 @@ const fr = {
     opening_hours: 'Heures d\'ouverture',
     location: 'Emplacement',
     admission: 'Admission',
-    included_with_general: 'Inclus avec l\'admission générale'
+    included_with_general: 'Inclus avec l\'admission générale',
+    need: 'Tout ce que vous devez savoir pour votre visite',
+    locations: 'Près du Grand Théâtre',
   },
 
   about: {
@@ -107,7 +111,8 @@ const fr = {
     student: 'Étudiant',
     child: 'Enfant (moins de 12 ans)',
     senior: 'Senior (65+)',
-    free: 'Gratuit'
+    free: 'Gratuit',
+    need: 'Tout ce que vous devez savoir pour votre visite'
   },
 
   virtual_tour: {
@@ -133,6 +138,16 @@ const fr = {
     student_price: '5000 CFA',
     child_price: 'Gratuit',
     senior_price: '6000 CFA'
+  },
+
+  opening_hours:{
+    hours: 'Mardi - Dimanche',
+    hours_range: '9h00 - 18h00',
+    closed_on_mondays: 'Fermé le lundi',
+    adults: 'Adultes : 10 000 FCFA',
+    students: 'Étudiants : 6 500 FCFA',
+    children: 'Enfants : Gratuit',
+    seniors: 'Seniors : 7 800 FCFA',
   }
 };
 

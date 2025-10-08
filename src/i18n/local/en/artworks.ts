@@ -1,8 +1,4 @@
 const enArtworks = {
-  nav: {},
-  footer: {},
-  home: {},
-  collections: {},
   exhibitions: {
     kingdoms_nile: {
       title: 'Kingdoms of the Nile',

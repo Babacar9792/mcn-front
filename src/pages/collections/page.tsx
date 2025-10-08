@@ -3,7 +3,6 @@ import { useState, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import Header from '../../components/feature/Header';
 import Footer from '../../components/feature/Footer';
-import Button from '../../components/base/Button';
 import { artworks } from '../../mocks/artworks';
 
 interface Artwork {

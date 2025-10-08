@@ -28,22 +28,22 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/50"></div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            {t('hero_title')}
+            {t('home.hero_title')}
           </h1>
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed">
-            {t('hero_subtitle')}
+            {t('home.hero_subtitle')}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to="/collections">
               <Button size="lg" className="w-full sm:w-auto">
                 <i className="ri-gallery-line mr-2"></i>
-                {t('explore_collections')}
+                {t('home.explore_collections')}
               </Button>
             </Link>
             <Link to="/virtual-tour">
               <Button variant="outline" size="lg" className="w-full sm:w-auto bg-white/10 backdrop-blur-sm border-white text-white hover:bg-white hover:text-black">
                 <i className="ri-vr-line mr-2"></i>
-                {t('virtual_tour')}
+                {t('home.virtual_tour')}
               </Button>
             </Link>
           </div>
@@ -54,9 +54,9 @@ export default function Home() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('featured_exhibitions')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('home.featured_exhibitions')}</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover our current exhibitions showcasing the diversity and richness of African civilizations
+              {t('home.description')}
             </p>
           </div>
           
@@ -84,7 +84,7 @@ export default function Home() {
                   <p className="text-gray-600 mb-4">{exhibition.description}</p>
                   <Link to="/exhibitions">
                     <Button variant="outline" size="sm">
-                      {t('learn_more')}
+                      {t('home.learn_more')}
                     </Button>
                   </Link>
                 </div>
@@ -98,9 +98,9 @@ export default function Home() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('featured_artworks')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('home.featured_artworks')}</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Explore some of our most treasured pieces from across African civilizations
+              {t('home.work')}
             </p>
           </div>
           
@@ -123,12 +123,12 @@ export default function Home() {
                     <Link to="/collections">
                       <Button variant="outline" size="sm">
                         <i className="ri-eye-line mr-1"></i>
-                        {t('view_details')}
+                        {t('collections.view_details')}
                       </Button>
                     </Link>
                     <Button variant="ghost" size="sm">
                       <i className="ri-qr-code-line mr-1"></i>
-                      {t('scan_qr')}
+                      {t('collections.scan_qr')}
                     </Button>
                   </div>
                 </div>
@@ -142,9 +142,9 @@ export default function Home() {
       <section className="py-20 bg-amber-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('visit_info')}</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">{t('exhibition.visit_info')}</h2>
             <p className="text-xl text-gray-600">
-              Everything you need to know for your visit
+              {t('exhibition.need')}
             </p>
           </div>
           
@@ -153,11 +153,11 @@ export default function Home() {
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-time-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('opening_hours')}</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('exhibition.opening_hours')}</h3>
               <div className="space-y-2 text-gray-600">
-                <p>Tuesday - Sunday</p>
-                <p className="font-semibold">9:00 AM - 6:00 PM</p>
-                <p className="text-sm">Closed on Mondays</p>
+                <p>{t('opening_hours.hours')}</p>
+                <p className="font-semibold">{t('opening_hours.hours_range')}</p>
+                <p className="text-sm">{t('opening_hours.closed_on_mondays')}</p>
               </div>
             </div>
             
@@ -165,12 +165,12 @@ export default function Home() {
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-ticket-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('admission')}</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('exhibition.admission')}</h3>
               <div className="space-y-2 text-gray-600">
-                <p>Adults: $15</p>
-                <p>Students: $10</p>
-                <p>Children: Free</p>
-                <p>Seniors: $12</p>
+                <p>{t('opening_hours.adults')}</p>
+                <p>{t('opening_hours.students')}</p>
+                <p>{t('opening_hours.children')}</p>
+                <p>{t('opening_hours.seniors')}</p>
               </div>
             </div>
             
@@ -178,11 +178,11 @@ export default function Home() {
               <div className="w-16 h-16 flex items-center justify-center bg-amber-100 rounded-full mx-auto mb-4">
                 <i className="ri-map-pin-line text-2xl text-amber-600"></i>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('location')}</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">{t('exhibition.location')}</h3>
               <div className="space-y-2 text-gray-600">
                 <p>Corniche Ouest</p>
                 <p>Dakar, Senegal</p>
-                <p className="text-sm">Near the Grand Theatre</p>
+                <p className="text-sm">{t('exhibition.locations')}</p>
               </div>
             </div>
           </div>
@@ -191,7 +191,7 @@ export default function Home() {
             <Link to="/contact">
               <Button size="lg">
                 <i className="ri-calendar-line mr-2"></i>
-                {t('book_tickets')}
+                {t('home.book_tickets')}
               </Button>
             </Link>
           </div>

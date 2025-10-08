@@ -354,7 +354,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h2 className="text-xl font-bold text-gray-900">Book Museum Tickets</h2>
-                    <p className="text-gray-600">Museum of Black Civilizations</p>
+                    <p className="text-gray-600">Musée des Civilisations Noires</p>
                   </div>
                 </div>
                 <button

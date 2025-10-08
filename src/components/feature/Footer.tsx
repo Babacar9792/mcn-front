@@ -16,7 +16,7 @@ export default function Footer() {
                 <i className="ri-ancient-gate-line text-xl text-white"></i>
               </div>
               <span className="text-xl font-bold" style={{ fontFamily: '"Pacifico", serif' }}>
-                Museum of Black Civilizations
+                Musée des Civilisations Noires
               </span>
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
@@ -75,13 +75,13 @@ export default function Footer() {
 
         <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
-            © 2024 Museum of Black Civilizations. {t('footer.rights_reserved')}
+            © 2024 Musée des Civilisations Noires. {t('footer.rights_reserved')}
           </p>
           <a 
             href="https://readdy.ai/?origin=logo" 
             className="text-gray-400 hover:text-amber-400 text-sm transition-colors duration-200 mt-2 sm:mt-0"
           >
-            Website Builder
+            {/* Website Builder */}
           </a>
         </div>
       </div>
