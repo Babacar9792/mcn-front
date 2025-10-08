@@ -16,6 +16,9 @@ export default function Header() {
     { name: t('nav.about'), href: '/about' },
     { name: t('nav.contact'), href: '/contact' }
   ];
+  console.log('====================================');
+  console.log(navigation);
+  console.log('====================================');
 
   const toggleLanguage = () => {
     const newLang = i18n.language === 'en' ? 'fr' : 'en';
