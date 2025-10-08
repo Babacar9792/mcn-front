@@ -54,7 +54,53 @@ const wo = {
     yoruba: 'Yoruba',
     view_details: 'Seetal benn benn',
     scan_qr: 'Scanal kod QR',
-    share: 'Seddoo'
+    share: 'Seddoo',
+    showing: 'Jàngalekat ci biir',
+    of: 'ci',
+    artworks: 'Benn wër',
+    no_artworks_found: 'Benn wër amul',
+    try_adjusting_search: 'Jëfandikoo ci ñaari wër yu xam-xam walla filtër yi',
+    share_artwork: 'Jox ci at ŋi',
+    share_this_piece: 'Jox ci at bu am solo',
+    share_via_device: 'Jox ci njariñ bi',
+    share_on_social_media: 'Jox ci social media yi',
+    share_via_email: 'Jox ci Email',
+    or_copy_link: 'Waaye defar liggéey bi',
+    qr_code: 'Kode QR',
+    scan_mobile: 'Skanal ngir expérience mobile',
+    how_to_use: 'Naka la ñu def',
+    open_camera: 'Jëfandikoo kamera bi ci sa telefoon',
+    point_camera: 'Doggal kamera bi ci QR code bi',
+    tap_notification: 'Soppali notification bi ngir fekk',
+    access_guide: 'Jël audio guide ak dund yu bees',
+    copy_link: 'Soppi Link',
+    scan_qr_mobile: 'Soppi QR Code ngir expérience mobile',
+    generate_qr: 'Jëfandikoo QR Code',
+    description_label: 'Ndekki',
+    multimedia_experience: 'Tàggatukaay yi',
+    audio_guide: {
+      title: 'Jàngalekat bu Ndokkal',
+      description: 'Ñaawlu ci xeet yu bees ak jàmm',
+      play: 'Jàppale',
+      audio_guide_content: 'Kontenu Giide Audio',
+      audio_guide_welcome: 'Nuyul ci giide audio bi ci',
+      audio_guide_welcome_description: 'Nyu wone ci sunu xeetu jàngat, xeet yu jëmm ak njàngat yu tekki ci xam-xam, ak lu wër ci njàngat ak xeetu artefact bu bees bi'
+    },
+    video_guide: {
+      title: 'Jàngal Video',
+      description: 'Xëlal yu xeex ci xibaar yi',
+      action: 'Wut'
+    },
+    favorites_actions: {
+      save: 'Jëfandikoo ci Favori',
+      copy: 'Soppal Link',
+      share: 'Sàpp'
+    },
+    video_guide_features_title: 'Ñaari xeetu giide video yi',
+    video_guide_feature_1: 'Jàngat ak njoŋante yu xam-xam',
+    video_guide_feature_2: 'Xeet yu jëmm ak importance historique',
+    video_guide_feature_3: 'Teknik yu artistik ak matériaux',
+    video_guide_feature_4: 'Xeet yu xam-xam ak jamono jàmm'
   },
 
   exhibition: {
@@ -78,7 +124,7 @@ const wo = {
     admission: 'Dugub',
     included_with_general: 'Dugub bu nekk ci wone bi',
     need: 'Ñu war a xam ci lépp ngir say yokkute',
-    locations: 'Bi ñu gën a yàgg ci Grand Théâtre'
+    locations: 'Bi ñu gën a yàgg ci Grand Théâtre',
   },
 
   about: {
